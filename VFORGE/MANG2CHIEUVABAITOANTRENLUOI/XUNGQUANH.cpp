@@ -2,17 +2,25 @@
 #include<bits/stdc++.h>
 using namespace std;
 
+char a[505][505];
+
+int dx[] = {-1, -1, -1, 0, 1, 1, 1, 0};
+int dy[] = {-1, 0, 1, -1, -1, 0, 1, 1};
+
 int main(){
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    if(fopen("DINH.INP", "r")){
+        freopen("DINH.INP", "r", stdin);
+        freopen("DINH.OUT", "w", stdout);
+    }
+
     long long n,m,q;
     cin >> n >> m >> q;
 
-    char a[n+5][m+5];
-
     for(int i=1;i<=n;i++){
-        for(int j=1;i<=m;j++){
+        for(int j=1;j<=m;j++){
             cin >> a[i][j];
         }
     }
@@ -23,29 +31,12 @@ int main(){
 
         int dem = 0;
 
-        if(a[x-1][y] == 'o'){
-            dem++;
-        }
-        if(a[x-1][y-1] == 'o'){
-            dem++;
-        }
-        if(a[x-1][y + 1] == 'o'){
-            dem++;
-        }
-        if(a[x-1][y + 1] == 'o'){
-            dem++;
-        }
-        if(a[x][y-1] == 'o'){
-            dem++;
-        }
-        if(a[x+1][y-1] == 'o'){
-            dem++;
-        }
-        if(a[x+1][y] == 'o'){
-            dem++;
-        }
-        if(a[x+1][y+1] == 'o'){
-            dem++;
+        for(int z=0;z<8;z++){
+            int u = x + dx[z];
+            int v = y + dy[z];
+            if(a[u][v] == 'o'){
+                dem++;
+            }
         }
         cout << dem << "\n";
     }
