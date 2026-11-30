@@ -1,0 +1,3574 @@
+{
+  "snapshot": "3546a2888c5d745ae0e5d52a8323237176cf6122",
+  "date": "2026-11-30",
+  "compiler": "g++ (MSYS2 UCRT64) 16.2.0",
+  "compile_command": "g++ -std=gnu++17 -O0 -Wall -Wextra -x c++ SOURCE -o TEMP/PROGRAM.exe",
+  "python": "3.14.10 (MSYS2 UCRT64)",
+  "syntax_command": "ast.parse(source, filename=path)",
+  "execution_limits": {
+    "timeout_seconds": 2,
+    "private_memory_limit_bytes": 268435456,
+    "isolation": "fresh temporary cwd for each run; Windows Job Object; not a filesystem/network security sandbox"
+  },
+  "comparison": "split on whitespace; compare tokens; exit code must be zero",
+  "brute_force": {
+    "seed": 93,
+    "arrays": 25,
+    "n": "1..8",
+    "checks": [
+      "TONGK",
+      "TONGLONHONK",
+      "TONGNHOHONK",
+      "Kadane",
+      "subset selection TONGK November",
+      "GIFT subset sum",
+      "CAPCHUDETOT pairs"
+    ]
+  },
+  "files": [
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/BAI2.cpp",
+      "sha256": "3c3b97d15ef4088a31cf966d67df19f77c23d46dd09659f723ce45fbc3431abf",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/MASO.cpp",
+      "sha256": "5c52649152b95c41a50cf789f24531e654b9b3a3e6856e57566c82d0ad9e9475",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/MAYMAN.cpp",
+      "sha256": "4899a21b976ec7f4634227ca8b749138da917203d9db55a6a9fb1cb18fa32530",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/NGUYENTO.cpp",
+      "sha256": "5c97246be80c93578e4632c7867a6b6a90d4a7a75fc0e84d753fb9f161ce5c09",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/NTLECH.cpp",
+      "sha256": "fe8a2d19424d23251a2466f971d06751bcc985ac94a2734043250e8b41f04ea1",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/SPP.cpp",
+      "sha256": "d9ad55b36c6b486f27400678cb34020304528d326d3218698df6dce3c2c1086e",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/TONGUOC.cpp",
+      "sha256": "2784d1fc6ce7ecf1571f3ba8492bd363b625253feee63221b05d3f4ed337e53f",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/VITRI.cpp",
+      "sha256": "c1c5764b24c9f0b4fb0ee1403ea9ae18ec4556869c3b70aa24cdf13ae67d664d",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day13month9\\VITRI.cpp:21:10: warning: comparison of integer expressions of different signedness: 'long long unsigned int' and 'long long int' [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day13month9\\VITRI.cpp:21:27: warning: comparison of integer expressions of different signedness: 'long long unsigned int' and 'long long int' [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/DEMSO.cpp",
+      "sha256": "b041b3dfdf28be3af4faffcc263fb5ad5b0816172071a8222b488cbe85837da1",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day17month11\\DEMSO.cpp:12:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day17month11\\DEMSO.cpp:15:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TAMGIAC.cpp",
+      "sha256": "9d10061f7f3ab371294522c1e8547b72f72ca9e789c12691d5076a3794227fdc",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "sha256": "67f351d87e72b1a93d4ca9c3d6e3977dd3284393434b2b34718a5ca7ee39a99e",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/BHK.cpp",
+      "sha256": "4f6e78e7d84c5977ae777a2c74bd9451b62eab0de9428986d22f4ede8d7aab69",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "sha256": "fca1cacb6517045419cf638910d339629a0d3a60c831bab487f6ca583161cd42",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/HUMBERGER.cpp",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": false,
+      "diagnostics": [
+        "C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/libmingw32.a(lib64_libmingw32_a-crtexewin.o):crtexewin.c:(.text.startup+0xc6): undefined reference to `WinMain'",
+        "collect2.exe: error: ld returned 1 exit status"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/MISTAKE.cpp",
+      "sha256": "7527de1902c6b4eb2731c246099a9c6d929fbf94648df72b8eed7c8c70759e0a",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/SOHOC.cpp",
+      "sha256": "58312bc8059a3aa5e52ef2bee36d62abff8e8b3c1aba4fd8167886aaefb644bb",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day23month9isad/BANSUNG.cpp",
+      "sha256": "a443c119ca3feb55052a7ccd1f79f9626084d97316a76105edd672825273ba60",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": false,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day23month9isad\\BANSUNG.cpp:21:24: error: no matching function for call to 'max(int, long long int)'",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day23month9isad\\BANSUNG.cpp:42:15: error: 'x' was not declared in this scope",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day23month9isad\\BANSUNG.cpp:40:19: warning: unused variable 'mid' [-Wunused-variable]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day23month9isad\\BANSUNG.cpp:24:1: warning: control reaches end of non-void function [-Wreturn-type]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day23month9isad/CANBANG.cpp",
+      "sha256": "73d760b5b8b0d8d60d1a8b156742349ea69672d97b9035bfe91674cb689f3b60",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day23month9isad/CHOXUAN.cpp",
+      "sha256": "c9d0906dcbde03ae1eb304f230d16e2cde395ed3b3f4cdd1fb1551f8c505828b",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day23month9isad/KHOANGCACH.cpp",
+      "sha256": "bc27998547a40f9ba9f4daa1fa71f7ab91ddfe9a3b1e9a2426a7dba17d1befdb",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day23month9isad\\KHOANGCACH.cpp:9:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day23month9isad\\KHOANGCACH.cpp:15:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day23month9isad\\KHOANGCACH.cpp:52:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day23month9isad\\KHOANGCACH.cpp:53:28: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day23month9isad/XOADOAN.cpp",
+      "sha256": "ecc9f9875007dc1dd3b869d9eff65e6e198f1ea175e55af3dab3b6178d16c9f3",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day25month8/BAI03.cpp",
+      "sha256": "39db34a3a6a18152981ffb67ab47d3eccb58225b3a0c5c305cbcb6cd19575fbd",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day25month8\\BAI03.cpp:16:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day25month8/CHUANHOA1.cpp",
+      "sha256": "1bc81a8afcdd13117646b70e5717621fe5426895663f2fa94987f4c6d97cb2e7",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day25month8/PAL1.cpp",
+      "sha256": "48d814c79cee0a596867073b1dd43b10b2608f6d19d984a9f2317fe1fe00fa2c",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day25month8/XAUDX.cpp",
+      "sha256": "8ef5775f7e93eabc32e3ccb6cbf8688e242b83f307f771b0625eaf14dbe9676b",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day25month8/XAUGON.cpp",
+      "sha256": "46a06d5465b69574117f05d19a921c9317c32ec7f507bd79b039597e4c7f051e",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day25month8\\XAUGON.cpp:16:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day26month8/DEMNT.cpp",
+      "sha256": "e6e860151ffe3ef84b074251a10f57e7c5642662bf85f4d3cfd19a156869e823",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\DEMNT.cpp:25:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\DEMNT.cpp:48:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\DEMNT.cpp:51:20: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day26month8/DEMTU.cpp",
+      "sha256": "e800f3ce4e4d001f746f7aaaa5e652d4dfa0206f1551901084217ee9edc2afe2",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\DEMTU.cpp:19:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day26month8/MATMA.cpp",
+      "sha256": "9c9df92f842073205597f2aa3426596551a7e450477336e53849e1bba7580766",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\MATMA.cpp:7:13: warning: comparison of integer expressions of different signedness: 'long long int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\MATMA.cpp:10:13: warning: comparison of integer expressions of different signedness: 'long long int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\MATMA.cpp:19:17: warning: comparison of integer expressions of different signedness: 'long long int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\MATMA.cpp:19:33: warning: comparison of integer expressions of different signedness: 'long long int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\MATMA.cpp:46:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\MATMA.cpp:49:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day26month8/NGUYENAM.cpp",
+      "sha256": "4c87e888ad54184f35c91e239b64a2ed10910a0bbca750ea033fbe5936b7e744",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\NGUYENAM.cpp:15:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\NGUYENAM.cpp:26:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\NGUYENAM.cpp:42:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\NGUYENAM.cpp:58:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\NGUYENAM.cpp:74:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\NGUYENAM.cpp:90:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day26month8/PASSWORD.cpp",
+      "sha256": "22d610d41e763b8dd33d6cf6c1370f391d74ac070098407a430dae0fc3480340",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\PASSWORD.cpp:26:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day26month8/TIMKHOA.cpp",
+      "sha256": "66863854f7a27c7c4b98bb821001c84b5b4aa8ddba568f5b0f2d6ec6f39cf37b",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\TIMKHOA.cpp:7:28: warning: comparison of integer expressions of different signedness: 'long long int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\TIMKHOA.cpp:10:28: warning: comparison of integer expressions of different signedness: 'long long int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\TIMKHOA.cpp:19:16: warning: comparison of integer expressions of different signedness: 'long long int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\TIMKHOA.cpp:19:31: warning: comparison of integer expressions of different signedness: 'long long int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\TIMKHOA.cpp:45:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\TIMKHOA.cpp:48:17: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day26month8/XOATT.cpp",
+      "sha256": "3d33890b9e01f813986e72bbb87402ad2b550feb5c3261af8d0210587305b1e8",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day26month8\\XOATT.cpp:37:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/BIA.cpp",
+      "sha256": "3637b849a0a10a24cfcca3b1d397ceb6c914a74fedeee04c3de6e4eacc470beb",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day28month8\\BIA.cpp:11:21: warning: comparison of integer expressions of different signedness: 'long long int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day28month8\\BIA.cpp:11:41: warning: comparison of integer expressions of different signedness: 'long long int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day28month8\\BIA.cpp:56:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day28month8\\BIA.cpp:57:13: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day28month8\\BIA.cpp:58:21: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/DEMCP.cpp",
+      "sha256": "c8f0d2eec331b75218cd59656c5cae398354ec779ae8c04b3454c24ec3e504e4",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/PHILAO.cpp",
+      "sha256": "402e2f215341f7d608420b7e0d3d845dc6e0f5af1899903af46a5ca994d97b3d",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day28month8\\PHILAO.cpp:24:15: warning: variable 'lon_nhat' set but not used [-Wunused-but-set-variable=]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/Suggest/CHUANHOA.cpp",
+      "sha256": "de64830f71e2dd26ca7f86770faab72e5bf5854f9150214fd524b836fd0f5196",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\Bài_GV_Tin\\Nộp\\day28month8\\Suggest\\CHUANHOA.cpp:16:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/Suggest/MASO.cpp",
+      "sha256": "1ae95aab04d044cfff427e19949adcf472fe5a9b4aa6441393960de3923b1f7b",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/VUON.cpp",
+      "sha256": "b2222b2ee86d6592239c6e94689796eff119f0631a3a46d34f03f9cd0176f8b9",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month9/DARR.cpp",
+      "sha256": "9a7b3c533272bf1961f5bc508a2e643f84681052b79c1411ee783ec5b5931bf3",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month9/ROBOT.cpp",
+      "sha256": "b5e9cc46a7075043951268c2d0048f5ed963b39f46b2b1778cabb8a536e4f147",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month9/TOWER.cpp",
+      "sha256": "9d86bc9dcb0b38483013a8aa3f14bd0e8195208eb9cef599b948c19df3bb8ed9",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month9/VISIT.cpp",
+      "sha256": "7d4beb5b81e381f8795a233808a7ebd2c824e5caa36f1ddb8f484daacb1373a2",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "PHUOCHUNGOJ/CACSOKOCHIAHET.cpp",
+      "sha256": "6caa06fc5e91fbe62081d781ad25157657b6643a74da82d1024830e4853b0ec9",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "PHUOCHUNGOJ/CHIADOIDONGTHOI.cpp",
+      "sha256": "de739911229a1f1d38115cd569a83a7d81cd4606326e7526fc783f0a346fb3a9",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "PHUOCHUNGOJ/CHONBOISOCOTONGLONNHAT.cpp",
+      "sha256": "796d15151d547a3b8e8a9e35e34371633da9aa3e0e40ae396607828c3a94afb3",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "PHUOCHUNGOJ/DOANCONCHIAHET.cpp",
+      "sha256": "9c7460fdd1b2f323e08dacd1de647e0f8a5353e222ca8aa1edc7186cfdc1df59",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "PHUOCHUNGOJ/SOBITHIEU.cpp",
+      "sha256": "83cfed9678003c087d680313f3781b584fb57ecd0d60a54c1b0787c6f1b18df6",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "PHUOCHUNGOJ/hellp.cpp",
+      "sha256": "29469a91a1ab0d51362435a3cd56184d39eb7dc006432c5b8d8d99409d27eea4",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/BXHGIAIDAU.cpp",
+      "sha256": "f8834d436c947c4f1a4bd0274202f2217c5ab982dbb8fa4aac76eaa2478c9bf6",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "sha256": "18f10cbff863feb59e0f64a3b4385f8e16749a474e3f904d4baaaa856540002c",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/CATGO.cpp",
+      "sha256": "343e13339d6e1d0c550b608eaea68c14863d37ede86bce09c704aa6251bf5c86",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/CHIEUDAIPHU.cpp",
+      "sha256": "ac00563726987302ad7f72aef31cf0ff865a5438631771be817fea87c6ad1472",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/DEMSOTRONGDOAN.cpp",
+      "sha256": "a6abfb5b50fd6de126195a9adc21050cb6568d52100cbb7b999aa72c219dcbe2",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/DIEMTOTNGHIEP.cpp",
+      "sha256": "932045c120e676736cc7130e190bbbe4fb914537d6066482b0da5982010822dd",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/DIEMTRONGDOAN.cpp",
+      "sha256": "e29e3e7ec7e7e7b2d5a1b6fde5f9186f207afebbd8bd556a3635760ae66b6372",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/GHEPSOBIG.cpp",
+      "sha256": "1afc84df9d782baa0ebce8210df2949a5ce6f49ae9010f94b58e5ae14612d25c",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/GIAIPHUONGTRINH.cpp",
+      "sha256": "ccf1b7ffb7c5cf9a40660c9e257b2b833e798f3038de011f4392eda7ffd20879",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "sha256": "041eb898d49730d71665452f489383c7af8cd268fb246bd4ed4e8080360aeba2",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/MANG2CHIEUVABAITOANTRENLUOI/BACSI.cpp",
+      "sha256": "90f766c3df71008c99f99a25f314f02dc6f8a7ce1827ebf2c04a02bc1ba0cabe",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/MANG2CHIEUVABAITOANTRENLUOI/BANGSO.cpp",
+      "sha256": "c58cfbc4a4784e7a2130a6e037e94f476451fe69ef29fa248c1430bd24f82a62",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/MANG2CHIEUVABAITOANTRENLUOI/DINH.cpp",
+      "sha256": "21f3f55c8736d80f2f10e325e629b4dab2a81a06da87440cb910c1b2afe843d5",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/MANG2CHIEUVABAITOANTRENLUOI/KHOANHVUNGPHANLOAI.cpp",
+      "sha256": "bdbc7ca87396cdd3ae6652c2659299312bb63c64a3bc98fa1b90f2662ddc2bab",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/MANG2CHIEUVABAITOANTRENLUOI/ROBOTGO.cpp",
+      "sha256": "2576620e30fa574d4224052375f340f8e49f365cc39bf995e7bf41f7c93609fd",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/MANG2CHIEUVABAITOANTRENLUOI/XOAYBANG.cpp",
+      "sha256": "442e8724e09fb700c0632ef4905627d3b58637ead050364969c030c4d3942364",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/MANG2CHIEUVABAITOANTRENLUOI/XUNGQUANH.cpp",
+      "sha256": "d6e10717fc970b60dca7384bc1a45535c1001a54e318991969776df360448e4f",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/MANG2CHIEUVABAITOANTRENLUOI/minmax.cpp",
+      "sha256": "1d289e617820e0b87b38aee017fa5aba3272fb2306d42dc5283772101ae8e5fd",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/NHAMAYSANXUAT.cpp",
+      "sha256": "d39e57a1ea77292e1f03e7cc199ff1409c391d223c2342c3e3e6f8871632348c",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/SO1DAUTIEN.cpp",
+      "sha256": "ce77dea70ce711b6a48a083ac93353ebdb79225b8e68abd4f2dc2a364eb2a7f7",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/SOBENHATLONHONX.cpp",
+      "sha256": "925fc50ace0e665d853d87dc2a14dacab43f28d0b74b86364a3ad89ff1b09ebf",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/TANXUATX.cpp",
+      "sha256": "9a7b084308e36b9ae036e36f81f78ea50fd4a4ab8037e266ebd04a2cc6da8944",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/THONGTINTHISINH.cpp",
+      "sha256": "ea277d8faa97b42f969116a6dce371aa155867223a616cd3a52b34f5d7d139e5",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/TOCDOANCHUOI.cpp",
+      "sha256": "889ca20a2747788087c0ff766c4a6c72508012dd5b344655fb962c433e8248b2",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\VFORGE\\TOCDOANCHUOI.cpp:14:15: warning: variable 'sum' set but not used [-Wunused-but-set-variable=]"
+      ]
+    },
+    {
+      "path": "VFORGE/TRUYENHINH.cpp",
+      "sha256": "ada6be16575ba9928901334f31953172ae9702b342dafc56d6c0d9abf39b7bbb",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/VITRICUOICUNG.cpp",
+      "sha256": "a4042e2b7aa2e61973fd573af13a162f5ad3a453f8726524acf0f2b319c3ffc4",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/VITRIX.cpp",
+      "sha256": "fcb1a1316c51eb6f62851602e0cca0e6693dfdb84600d357fb9fe5864c4659c2",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/buy.cpp",
+      "sha256": "3da6e574c46c4be9c7259975f5d2b81fbee9afb72b7c9762345cfa6f6267ef31",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/camera.cpp",
+      "sha256": "1c5a92d42618e4392fa486777dbb077e269e36d21cba8b823f61ded68200d4ea",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "du_an_game/ASCII_Battle_Arena.cpp",
+      "sha256": "d862429a1f4ba8bcd5512868a7946a681a0c4ead7118934ccb8bf2c94f5bc6b7",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\du_an_game\\ASCII_Battle_Arena.cpp:10:31: warning: unused parameter 'ATK_ENEMY' [-Wunused-parameter]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\du_an_game\\ASCII_Battle_Arena.cpp:11:51: warning: unused parameter 'HP_YOU' [-Wunused-parameter]"
+      ]
+    },
+    {
+      "path": "du_an_game/chill.cpp",
+      "sha256": "e96c2afafa14f0fa6f931c4528ec48d56dd9a871810b3766c6f86b76438f3fad",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/BFSCOBAN.cpp",
+      "sha256": "b869b9550a21076c57f6d8084540e22b56a659b5ccd4c70d78dd0443984bd986",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/BOBASODEP.cpp",
+      "sha256": "61648f3f15550ef2b5ce46e9906515ffaac6c3b605fb5b8ce5c715fe0fc3ab30",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/BOISOTRONGDOAN.cpp",
+      "sha256": "d066badae8140f397354208bd1420fce5844f3497b88267a656f7f68a840c1cd",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/Balanced_Round.cpp",
+      "sha256": "b62860d29df3cb183b2498b1140ebe3e96bd54c862d483c504660e171ff58523",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/Building Roads.cpp",
+      "sha256": "a535cbcb99ce712070732e994cb5e6489c5afc034d75251c84100b3d8e630936",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\hoc_C++\\Building Roads.cpp:48:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::vector<long long int>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "hoc_C++/CANBANG.cpp",
+      "sha256": "1580df1cb1046adbfddf5b211c8eab1b8177419a66502e7c43680a1121b38e58",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/CAYKHUNGNHONHAT.cpp",
+      "sha256": "cbc65be7549c8cbf3306a547d33a0327e2af78087f7951845a23d65397ad0f74",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/CBAI1.cpp",
+      "sha256": "8e126e3069af710cdfc7a523ff627a92a577fa3b1631400199190e10d0d44b1a",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "sha256": "4ce7695bd251e04df3fdbdeea8d5ca1e998350204181ad3f91bfd2aac5a510c7",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/CBAI3.cpp",
+      "sha256": "c1f61be626afcd6f5659d9e286a919bdc44f166501adfe864b41174bd588ba00",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/COINPILES.cpp",
+      "sha256": "8fe80f1007c395baa5ca77d81fc873d94d2e8253a19198121a1322501ed756fe",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/DAISO.cpp",
+      "sha256": "cdcbf3dce2f643d6775b85a512a2c596bd37311c0e4b144786e13a51fffe5032",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/DANDEN.cpp",
+      "sha256": "f0bc163f2f4870c90761bb6f706251827cbe8cfb6c593b5c8cd689f725aa499a",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/DAYDEN.cpp",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": false,
+      "diagnostics": [
+        "C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: C:/msys64/ucrt64/bin/../lib/gcc/x86_64-w64-mingw32/16.2.0/../../../../lib/libmingw32.a(lib64_libmingw32_a-crtexewin.o):crtexewin.c:(.text.startup+0xc6): undefined reference to `WinMain'",
+        "collect2.exe: error: ld returned 1 exit status"
+      ]
+    },
+    {
+      "path": "hoc_C++/DIEMDANHVANGMAT.cpp",
+      "sha256": "b8df9e4f81e7f562260156b2741944d2d232ebcd95d6c26d643cd806bfaa0c80",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/DIVISIBLE SEQUENCE.cpp",
+      "sha256": "7218170a2d28b87fdc8a90fcef81c3c4b8a4f71be5cda572b97172993bcf1cb0",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/DOITIEN.cpp",
+      "sha256": "06b2cb3ed7d2bffa304ad9e896729ea751352393b563e87304bf82b0dae1f193",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\hoc_C++\\DOITIEN.cpp:11:15: warning: unused variable 'g' [-Wunused-variable]"
+      ]
+    },
+    {
+      "path": "hoc_C++/DSU_RETEST.cpp",
+      "sha256": "bfe1407428cddab50c0d18540199466c0818cd59e126defc1e77e72659945c63",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/GIATRITAP.cpp",
+      "sha256": "1be3de8065df95656e2c03b54f7e54eaa372333041520e3fe3762163d47c43a2",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/GTNL.cpp",
+      "sha256": "78acfb223251f8e88e82dc94de40ac0879c6009ff6aa47bb8f9af8532398f22f",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/KHOANGCACH.cpp",
+      "sha256": "d9f005a15ebf02522a4b7ae75f8245542f9ce1ccf25ea27ed379252ee4a915ae",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\hoc_C++\\KHOANGCACH.cpp:10:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\hoc_C++\\KHOANGCACH.cpp:16:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\hoc_C++\\KHOANGCACH.cpp:50:22: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\hoc_C++\\KHOANGCACH.cpp:51:28: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "hoc_C++/MUAQUA.cpp",
+      "sha256": "0d330986477420023d8c09e87cb81fb3c308629abe05f1ba90fcc009b2f15d6f",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/NGTOL.cpp",
+      "sha256": "f9c372fe5ea049c61482a17c34bae835fdba9f35c42dcb6553197bbd20ef74c8",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/Nguyên tố lệch.cpp",
+      "sha256": "1a81f1a625127e90892607fa8d7aa3c48fedd0145554cd4a109f7608b5d412cc",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/POWER3.cpp",
+      "sha256": "e832322303e53cccbdec83236796dce9a6200e01d1b78c681b67ccc3b20bba5c",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/RCP.cpp",
+      "sha256": "2dc07b3f7cd520953a2fd126faf67012c8f0b2cc0dbf3b0a08e0609a60170a7e",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/SOCAP.cpp",
+      "sha256": "f7d8cc69a0c3a97b708a8519241382062cf33004b6ff723eaef88c92f95dc993",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/SOCHINHPHUONG.cpp",
+      "sha256": "a32af17b0160b1408893143ffe28dc5c7a099af8840207c2a79c42232383ddf8",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/SOCO3UOC.cpp.txt",
+      "sha256": "7b283acab247b4195cd3c032571075fd08a44ce1ab44a93bc28871215f44da85",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/SODACBIET.cpp",
+      "sha256": "61aaa3ce16959f19bf59d57d99c857b11bb378670d4ada6251ee4dd91a66ad83",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/Shipper.cpp.txt",
+      "sha256": "b257eb601d964fd386329ee8116482599c20d2db45a610c5409281a10618f10b",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/Song_nguyen_to.cpp",
+      "sha256": "8d6afdc6aa483f0c05371672971eddb47c6c143c334075e06e9c054acfceb41f",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/T-prime.cpp",
+      "sha256": "d8201270f1c33378b598a3a7f52b60d7d5235cf986131922e3e6f5d1bd89affc",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/THEATRESQUARE.cpp",
+      "sha256": "97d806f31dfa3bea9b2b17d698290706b701a8b7a41a47beb49c3945aa592125",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/THODIXEMPHIM.cpp",
+      "sha256": "eae6128f1e410c53e3f6e6666356c866ba3ec39e6531b7a762e1b5f18c57bb25",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/TIMCAPSO.cpp",
+      "sha256": "4b400d603ce9a4453b0bd3be84a446c45cbc28d60ac19bb7d074e0c8afdcd223",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "sha256": "8adb0b18bf00487c6f00be96f79bc0fdcf05ac326b911a5c032b73e9bb87f21c",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "sha256": "63916c8b1fdbf3d009fabaa9009a3b418d54ad7d3ea530666bf0535f1b787408",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "sha256": "5d6b3b957ea638c3b96bc6f435d0c7195f1e0656bc7f0e54979851b029562db2",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/TRAMCAMBIEN.cpp",
+      "sha256": "00fc7c5249725708784c2326eeed653fb67f57ff6a2ed4b856cf42e817f79323",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/TUVIETTAT.cpp",
+      "sha256": "ad149fd68f99dbbd91e091a8aa57bda313c1def2624f9406c43df4d34be9f4ca",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": false,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\hoc_C++\\TUVIETTAT.cpp:12:30: warning: multi-character character constant [-Wmultichar]",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\hoc_C++\\TUVIETTAT.cpp:12:11: error: 'i' was not declared in this scope",
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\hoc_C++\\TUVIETTAT.cpp:16:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "hoc_C++/Target _Practice.cpp",
+      "sha256": "9215d040ebe94e5665c7c0f791426802e71ed930435e536b14505dc9858ab2d4",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/UOCCHUNGLONNHAT.cpp",
+      "sha256": "82eec97cef8c7e3bb17504f0160f1822b42df6712fbba6560bd3ae6cbd43151d",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/UOCNGUYENTO.cpp",
+      "sha256": "fe38f45499126b82cb2ef3efaf6b5a17856ac2a1aea10d558d975bf8a7dbe7d5",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_C++/XOASO.cpp",
+      "sha256": "826453f50e86dff0e0227d621e930421f1567f651ef91c10d9aaa850bcc5d7e3",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": [
+        "C:\\Users\\Admin\\Documents\\GitHub\\hoc\\hoc_C++\\XOASO.cpp:12:18: warning: comparison of integer expressions of different signedness: 'int' and 'std::__cxx11::basic_string<char>::size_type' {aka 'long long unsigned int'} [-Wsign-compare]"
+      ]
+    },
+    {
+      "path": "hoc_C++/xepsach.cpp",
+      "sha256": "43c2ccadc1731395694064f9f3bdef7722aefb6c922b5799d1243dfbeec7a3cf",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "khảo sát/AREA.cpp",
+      "sha256": "e04a8a1911d2ebd4f09b0cbf153b2951d027ab69aafc1f85703e8611cf5dc0dc",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "khảo sát/Basic_3.cpp",
+      "sha256": "f2d11f8634c1619008845ff8bab0199716eea3fb67735f1972f734f67d142099",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "khảo sát/Kami.cpp",
+      "sha256": "14460f2c2f9cb98c53c9ac7bc8b8d4fc64a5d6b6ea02532806d551530105b83f",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "khảo sát/MANGGIONGNHAU.cpp",
+      "sha256": "7c82ab332566629de08dd4cc8403aa3f1d070b79cf47f446fdd055d6751bb14f",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "khảo sát/NHUNGLACO.cpp",
+      "sha256": "dab1c20a2ff0f373b0c73c1272049d645b770c3bb7f81ed965524ba5f757ece6",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "khảo sát/Swap.cpp",
+      "sha256": "600d12baeda9fd7f10c4a9858b7066cc97527b5b133ef2c1e55f7b657de8f4d3",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "khảo sát/TAMGIACSAO.cpp",
+      "sha256": "9ae27fb7a51f1631a2aa3b873797749cc833ec14b8b114f90eb8623125c61a1a",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "khảo sát/TIENDIEN.cpp",
+      "sha256": "e6e4207aa5555ffd83ba5f48a2d421d97929a7eae64366bc69d1d586a0118c32",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "khảo sát/TONGDUONGCHEO.cpp",
+      "sha256": "df7753b46fcd4ef569405fcfbc213ea04465da6f9ee0ece2a503ce2efbec516a",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "test.cpp",
+      "sha256": "e44a6495a32b55f99a01f29b4edd81e0c504b181027ab268b942471a1a6e60ec",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "VFORGE/MANGCONGDON/TONGDOAN.cpp",
+      "sha256": "074a969a295bee9ed6fbe6ae817016562bb334cd290b22af330b5d008012f6e0",
+      "read_entire_source": true,
+      "check": "compile_and_link",
+      "ok": true,
+      "diagnostics": []
+    },
+    {
+      "path": "hoc_python/DEMNET.py",
+      "sha256": "50b555aa504212f4728238b02418f38fac8398f870f950a497705ae659b6cb2b",
+      "read_entire_source": true,
+      "check": "syntax",
+      "ok": false,
+      "diagnostics": "invalid syntax (hoc_python/DEMNET.py, line 32)"
+    },
+    {
+      "path": "hoc_python/Khoảng cách đơn giản.py",
+      "sha256": "6d3c74b88373599649fadce1009a0268663f3a07b377367d90c259ea7dfcbb04",
+      "read_entire_source": true,
+      "check": "syntax",
+      "ok": true
+    },
+    {
+      "path": "hoc_python/Sắp xếp không giảm.py",
+      "sha256": "577f24850a40ab0bf14f557ffb5af2d0962bd2d3225241b1b86f657d0bba8071",
+      "read_entire_source": true,
+      "check": "syntax",
+      "ok": true
+    },
+    {
+      "path": "hoc_python/THOIGIANGAPNHAU.py",
+      "sha256": "f4f47e88f22da9c9468815090c9d249b196d89e28bf1b5573828c917d34aeb73",
+      "read_entire_source": true,
+      "check": "syntax",
+      "ok": true
+    },
+    {
+      "path": "hoc_python/TONGDONGIAN.py",
+      "sha256": "db47381a67e2eea90e0aa3dbc86a70adfbc6357ef7a09ac0e5048eb143eb89ca",
+      "read_entire_source": true,
+      "check": "syntax",
+      "ok": true
+    },
+    {
+      "path": "hoc_python/TRASUA.py",
+      "sha256": "e2a8dfce90a2611590b8c4c4e87296e5d4e852da5ac8c8154bf7fd1d8e59f360",
+      "read_entire_source": true,
+      "check": "syntax",
+      "ok": true
+    },
+    {
+      "path": "hoc_python/calexp/calexp.py",
+      "sha256": "cf07f1db5338ab97f47f575347d13b6f4faf933699f77c7afdf6faeb99c6412d",
+      "read_entire_source": true,
+      "check": "syntax",
+      "ok": true
+    },
+    {
+      "path": "hoc_python/python_day1.py",
+      "sha256": "11ae5315775b13326cb8d6d391979016d18f4fddbc19d9adf9bdb07969640dee",
+      "read_entire_source": true,
+      "check": "syntax",
+      "ok": true
+    },
+    {
+      "path": "hoc_python/python_day2.py",
+      "sha256": "0c5bac58ac2be492945bdfef4ccfbbf0932ad1850b5138f9d9ac0f80041b6cfd",
+      "read_entire_source": true,
+      "check": "syntax",
+      "ok": true
+    }
+  ],
+  "tests": [
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TAMGIAC.cpp",
+      "input": "40 45 80",
+      "expected": "KHONG",
+      "actual": "KHONG",
+      "returncode": 0,
+      "passed": true,
+      "kind": "PDF sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TAMGIAC.cpp",
+      "input": "40 60 80",
+      "expected": "NHON",
+      "actual": "NHON",
+      "returncode": 0,
+      "passed": true,
+      "kind": "PDF sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TAMGIAC.cpp",
+      "input": "90 40 50",
+      "expected": "VUONG",
+      "actual": "VUONG",
+      "returncode": 0,
+      "passed": true,
+      "kind": "PDF sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TAMGIAC.cpp",
+      "input": "30 100 50",
+      "expected": "TU",
+      "actual": "TU",
+      "returncode": 0,
+      "passed": true,
+      "kind": "PDF sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "4 10\n2 2 5 6",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "PDF sample / constraint edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "4 1\n2 6 5 2",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "PDF sample / constraint edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "2 -5\n-10 4",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "PDF sample / constraint edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/DEMSO.cpp",
+      "input": "aB12C2de184a0012a45",
+      "expected": "3",
+      "actual": "3\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "PDF sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/DEMSO.cpp",
+      "input": "aB12C12de184a0012a45",
+      "expected": "2",
+      "actual": "2\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "PDF sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/TONGUOC.cpp",
+      "input": "8 13 10",
+      "expected": "18",
+      "actual": "18",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample / edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/TONGUOC.cpp",
+      "input": "1 1 1",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample / edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/MAYMAN.cpp",
+      "input": "10",
+      "expected": "1\n4",
+      "actual": "1\n4",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample / edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/MAYMAN.cpp",
+      "input": "1000000000",
+      "expected": "15811\n5270574461624",
+      "actual": "15811\n5270574461624",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample / edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/VITRI.cpp",
+      "input": "6",
+      "expected": "9",
+      "actual": "9",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample / edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/VITRI.cpp",
+      "input": "2",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample / edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/NTLECH.cpp",
+      "input": "5\n23 232 311 15 60",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/NGUYENTO.cpp",
+      "input": "8 3\n18 3 25 7 -5 13 2 -203\n1 3\n2 6\n6 8",
+      "expected": "1\n3\n2",
+      "actual": "1\n3\n2\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/SPP.cpp",
+      "input": "18",
+      "expected": "18",
+      "actual": "18",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/SPP.cpp",
+      "input": "10",
+      "expected": "12",
+      "actual": "12",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day13month9/MASO.cpp",
+      "input": "60 60",
+      "expected": "0",
+      "actual": "1 60",
+      "returncode": 0,
+      "passed": false,
+      "kind": "DOCX counterexample: repeated prime power"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/Suggest/MASO.cpp",
+      "input": "20 52",
+      "expected": "2 30",
+      "actual": "2 30",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOC/ DOCX sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/Suggest/MASO.cpp",
+      "input": "1 105",
+      "expected": "7 30",
+      "actual": "7 30",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOC/ DOCX sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/Suggest/MASO.cpp",
+      "input": "1 20",
+      "expected": "0",
+      "actual": "0 2000000000000000000",
+      "returncode": 0,
+      "passed": false,
+      "kind": "DOC/ DOCX sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/VUON.cpp",
+      "input": "6 4",
+      "expected": "16",
+      "actual": "16",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/VUON.cpp",
+      "input": "20 20",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/VUON.cpp",
+      "input": "12 18",
+      "expected": "144",
+      "actual": "144",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/DEMCP.cpp",
+      "input": "1 10",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample / edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/DEMCP.cpp",
+      "input": "20 80",
+      "expected": "4",
+      "actual": "4",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample / edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/DEMCP.cpp",
+      "input": "26 30",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample / edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/DEMCP.cpp",
+      "input": "1000000000000000000 1000000000000000000",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample / edge"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/BIA.cpp",
+      "input": "sonnam13331hungyen0990",
+      "expected": "13331",
+      "actual": "13331",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/BIA.cpp",
+      "input": "van5bia009009asonam",
+      "expected": "9009",
+      "actual": "9009",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/BIA.cpp",
+      "input": "lequydonhunghasonnam",
+      "expected": "-1",
+      "actual": "-1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/PHILAO.cpp",
+      "input": "3 5 2 4\n10 4 1",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample / zero target"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/PHILAO.cpp",
+      "input": "6 25 3 10\n9 9 20 15 1 8",
+      "expected": "4",
+      "actual": "4",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample / zero target"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/PHILAO.cpp",
+      "input": "1 0 1 10\n1",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "HTML DOC sample / zero target"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month9/DARR.cpp",
+      "input": "3\n2 4 5",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month9/ROBOT.cpp",
+      "input": "5\n2\n1 1\n2 3",
+      "expected": "40",
+      "actual": "40",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month9/TOWER.cpp",
+      "input": "9\n7 5 5\n4 4 8\n1 1 5\n4 2 2\n5 1 5\n4 2 7\n2 9 2\n1 3 3\n5 5 5",
+      "expected": "4 13",
+      "actual": "4 13",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month9/VISIT.cpp",
+      "input": "5 50\n5 3\n1 1\n10 4\n7 2\n60 1",
+      "expected": "8",
+      "actual": "8",
+      "returncode": 0,
+      "passed": true,
+      "kind": "DOCX sample"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/MISTAKE.cpp",
+      "input": "123 1",
+      "expected": "124 124",
+      "actual": "34 34",
+      "returncode": 0,
+      "passed": false,
+      "kind": "counterexample to digit substitution"
+    },
+    {
+      "path": "hoc_C++/T-prime.cpp",
+      "input": "1\n5",
+      "expected": "4",
+      "actual": "4 5 \r\n",
+      "returncode": 0,
+      "passed": false,
+      "kind": "counterexample to square of prime interpretation"
+    },
+    {
+      "path": "hoc_C++/Song_nguyen_to.cpp",
+      "input": "1\n2 3",
+      "expected": "2",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": false,
+      "kind": "counterexample to prime divisor-count interpretation"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day28month8/Suggest/CHUANHOA.cpp",
+      "input": "a,b",
+      "expected": "a, b",
+      "actual": "a, ",
+      "returncode": 0,
+      "passed": false,
+      "kind": "counterexample to punctuation normalization"
+    },
+    {
+      "path": "khảo sát/MANGGIONGNHAU.cpp",
+      "input": "2\n1 1\n2 2",
+      "expected": "NO",
+      "actual": "YES",
+      "returncode": 0,
+      "passed": false,
+      "kind": "counterexample IF intended multiset equality"
+    },
+    {
+      "path": "PHUOCHUNGOJ/DOANCONCHIAHET.cpp",
+      "input": "3\n1 2 3",
+      "expected": "3",
+      "actual": "2",
+      "returncode": 0,
+      "passed": false,
+      "kind": "counterexample IF intended all divisible subarrays"
+    },
+    {
+      "path": "PHUOCHUNGOJ/hellp.cpp",
+      "input": "3\n1 2 3",
+      "expected": "3",
+      "actual": "2",
+      "returncode": 0,
+      "passed": false,
+      "kind": "counterexample IF intended all divisible subarrays"
+    },
+    {
+      "path": "du_an_game/ASCII_Battle_Arena.cpp",
+      "input": "2\n",
+      "expected": "========================\n      BATTLE ARENA\n========================\n PLAY [1]     QUIT[2]\n>SEE YOU AGAIN",
+      "actual": "========================\r\n      BATTLE ARENA\t\t \r\n========================\r\n\r\n\r\n PLAY [1]     QUIT[2]   \r\n>SEE YOU AGAIN\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "smoke: quit at menu"
+    },
+    {
+      "path": "hoc_python/TONGDONGIAN.py",
+      "input": "10",
+      "expected": "55",
+      "actual": "55\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic"
+    },
+    {
+      "path": "hoc_python/calexp/calexp.py",
+      "input": "2 3",
+      "expected": "18",
+      "actual": "18\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic"
+    },
+    {
+      "path": "hoc_python/Khoảng cách đơn giản.py",
+      "input": "3 1 5",
+      "expected": "A",
+      "actual": "A\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic"
+    },
+    {
+      "path": "hoc_python/Sắp xếp không giảm.py",
+      "input": "5\n3 -1 2 2 0",
+      "expected": "-1 0 2 2 3",
+      "actual": "-1 0 2 2 3\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic"
+    },
+    {
+      "path": "hoc_python/THOIGIANGAPNHAU.py",
+      "input": "10\n2\n3",
+      "expected": "Hai xe gap nhau sau 2.0 gio.",
+      "actual": "Hai xe gap nhau sau 2.0 gio.\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic"
+    },
+    {
+      "path": "hoc_python/TRASUA.py",
+      "input": "5 4 10 8",
+      "expected": "40",
+      "actual": "40\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic branch"
+    },
+    {
+      "path": "hoc_python/TRASUA.py",
+      "input": "4 4 10 8",
+      "expected": "40",
+      "actual": "40\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic equality edge"
+    },
+    {
+      "path": "hoc_python/python_day1.py",
+      "input": "2\n4",
+      "expected": "BAI 1 AM,DUONG,ZERO\nBAI 2 TINH TONG\nBAI 3 SO LON NHAT\nBAI: \n6",
+      "actual": "BAI 1 AM,DUONG,ZERO\r\nBAI 2 TINH TONG\r\nBAI 3 SO LON NHAT\r\nBAI: \r\n6\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic"
+    },
+    {
+      "path": "hoc_python/python_day2.py",
+      "input": "aba",
+      "expected": "chuoi:  aba\ndo dai:  3\ndao nguoc:  aba\nso ki tu khac nhau:  2\nnhieu nhat:  a   2",
+      "actual": "chuoi:  aba\r\ndo dai:  3\r\ndao nguoc:  aba\r\nso ki tu khac nhau:  2\r\nnhieu nhat:  a   2\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n8 -4\n4 0 -4 -4 0 -3 -3 1",
+      "expected": "4",
+      "actual": "4\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n8 -4\n4 0 -4 -4 0 -3 -3 1",
+      "expected": "18",
+      "actual": "18\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n8 -4\n4 0 -4 -4 0 -3 -3 1",
+      "expected": "6",
+      "actual": "6\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "8\n4 0 -4 -4 0 -3 -3 1",
+      "expected": "4",
+      "actual": "4",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "8 -4\n4 0 -4 -4 0 -3 -3 1",
+      "expected": "8",
+      "actual": "8",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "8\n13 3 10 1 10 9 15 2",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "8\n10 9 5 6 1 10 1 10\n3 3 10 7 2 9 4 9",
+      "expected": "14",
+      "actual": "14",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n5 -5\n0 -2 2 -4 -4",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n5 -5\n0 -2 2 -4 -4",
+      "expected": "7",
+      "actual": "7\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n5 -5\n0 -2 2 -4 -4",
+      "expected": "3",
+      "actual": "3\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "5\n0 -2 2 -4 -4",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "5 -5\n0 -2 2 -4 -4",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "5\n3 10 15 13 2",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "5\n1 1 4 0 3\n9 3 9 6 2",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n6 -3\n2 -4 2 1 -3 3",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n6 -3\n2 -4 2 1 -3 3",
+      "expected": "13",
+      "actual": "13\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n6 -3\n2 -4 2 1 -3 3",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "6\n2 -4 2 1 -3 3",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "6 -3\n2 -4 2 1 -3 3",
+      "expected": "4",
+      "actual": "4",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "6\n11 9 11 2 15 12",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "6\n4 5 9 1 8 0\n4 8 0 6 8 0",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n1 4\n5",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n1 4\n5",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n1 4\n5",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "1\n5",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "1 4\n5",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "1\n15",
+      "expected": "15",
+      "actual": "15",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "1\n7\n0",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n1 1\n3",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n1 1\n3",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n1 1\n3",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "1\n3",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "1 1\n3",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "1\n15",
+      "expected": "15",
+      "actual": "15",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "1\n2\n8",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n5 -5\n3 -3 -1 5 -2",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n5 -5\n3 -3 -1 5 -2",
+      "expected": "9",
+      "actual": "9\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n5 -5\n3 -3 -1 5 -2",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "5\n3 -3 -1 5 -2",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "5 -5\n3 -3 -1 5 -2",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "5\n6 1 3 12 11",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "5\n1 10 5 3 7\n0 8 5 9 4",
+      "expected": "6",
+      "actual": "6",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n3 3\n1 0 4",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n3 3\n1 0 4",
+      "expected": "2",
+      "actual": "2\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n3 3\n1 0 4",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "3\n1 0 4",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "3 3\n1 0 4",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "3\n7 5 3",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "3\n0 4 0\n10 6 8",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n1 3\n-3",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n1 3\n-3",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n1 3\n-3",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "1\n-3",
+      "expected": "-3",
+      "actual": "-3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "1 3\n-3",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "1\n6",
+      "expected": "6",
+      "actual": "6",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "1\n7\n0",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n6 5\n3 4 0 -5 -5 5",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n6 5\n3 4 0 -5 -5 5",
+      "expected": "3",
+      "actual": "3\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n6 5\n3 4 0 -5 -5 5",
+      "expected": "11",
+      "actual": "11\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "6\n3 4 0 -5 -5 5",
+      "expected": "7",
+      "actual": "7",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "6 5\n3 4 0 -5 -5 5",
+      "expected": "6",
+      "actual": "6",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "6\n10 10 15 2 5 2",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "6\n8 0 4 1 2 7\n8 1 7 7 10 6",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n3 1\n-2 4 -3",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n3 1\n-2 4 -3",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n3 1\n-2 4 -3",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "3\n-2 4 -3",
+      "expected": "4",
+      "actual": "4",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "3 1\n-2 4 -3",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "3\n15 12 12",
+      "expected": "9",
+      "actual": "9",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "3\n8 2 3\n7 0 7",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n7 2\n-3 -1 5 1 2 -2 1",
+      "expected": "2",
+      "actual": "2\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n7 2\n-3 -1 5 1 2 -2 1",
+      "expected": "7",
+      "actual": "7\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n7 2\n-3 -1 5 1 2 -2 1",
+      "expected": "12",
+      "actual": "12\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "7\n-3 -1 5 1 2 -2 1",
+      "expected": "8",
+      "actual": "8",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "7 2\n-3 -1 5 1 2 -2 1",
+      "expected": "6",
+      "actual": "6",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "7\n12 13 7 2 8 14 7",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "7\n0 6 3 9 0 10 5\n5 1 0 1 9 3 8",
+      "expected": "11",
+      "actual": "11",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n6 -1\n-2 4 -2 -3 0 5",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n6 -1\n-2 4 -2 -3 0 5",
+      "expected": "9",
+      "actual": "9\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n6 -1\n-2 4 -2 -3 0 5",
+      "expected": "6",
+      "actual": "6\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "6\n-2 4 -2 -3 0 5",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "6 -1\n-2 4 -2 -3 0 5",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "6\n4 5 11 9 4 9",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "6\n6 2 1 5 2 2\n0 10 3 10 10 1",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n3 5\n-2 -1 4",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n3 5\n-2 -1 4",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n3 5\n-2 -1 4",
+      "expected": "3",
+      "actual": "3\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "3\n-2 -1 4",
+      "expected": "4",
+      "actual": "4",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "3 5\n-2 -1 4",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "3\n14 7 11",
+      "expected": "4",
+      "actual": "4",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "3\n3 4 2\n3 9 4",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n6 0\n-1 2 5 -1 -5 0",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n6 0\n-1 2 5 -1 -5 0",
+      "expected": "7",
+      "actual": "7\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n6 0\n-1 2 5 -1 -5 0",
+      "expected": "7",
+      "actual": "7\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "6\n-1 2 5 -1 -5 0",
+      "expected": "7",
+      "actual": "7",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "6 0\n-1 2 5 -1 -5 0",
+      "expected": "6",
+      "actual": "6",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "6\n9 11 3 6 2 11",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "6\n5 10 8 3 8 2\n2 2 3 1 0 10",
+      "expected": "10",
+      "actual": "10",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n3 -5\n-4 4 2",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n3 -5\n-4 4 2",
+      "expected": "3",
+      "actual": "3\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n3 -5\n-4 4 2",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "3\n-4 4 2",
+      "expected": "6",
+      "actual": "6",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "3 -5\n-4 4 2",
+      "expected": "-1",
+      "actual": "-1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "3\n10 5 12",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "3\n2 9 1\n2 9 3",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n7 4\n-4 2 5 1 4 0 -1",
+      "expected": "2",
+      "actual": "2\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n7 4\n-4 2 5 1 4 0 -1",
+      "expected": "6",
+      "actual": "6\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n7 4\n-4 2 5 1 4 0 -1",
+      "expected": "13",
+      "actual": "13\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "7\n-4 2 5 1 4 0 -1",
+      "expected": "12",
+      "actual": "12",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "7 4\n-4 2 5 1 4 0 -1",
+      "expected": "6",
+      "actual": "6",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "7\n1 3 1 13 10 9 1",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "7\n9 5 8 0 2 7 2\n3 7 2 1 10 4 3",
+      "expected": "12",
+      "actual": "12",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n2 -3\n3 -3",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n2 -3\n3 -3",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n2 -3\n3 -3",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "2\n3 -3",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "2 -3\n3 -3",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "2\n1 4",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "2\n5 6\n10 3",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n8 -1\n2 0 5 -1 0 2 3 -5",
+      "expected": "2",
+      "actual": "2\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n8 -1\n2 0 5 -1 0 2 3 -5",
+      "expected": "20",
+      "actual": "20\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n8 -1\n2 0 5 -1 0 2 3 -5",
+      "expected": "6",
+      "actual": "6\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "8\n2 0 5 -1 0 2 3 -5",
+      "expected": "11",
+      "actual": "11",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "8 -1\n2 0 5 -1 0 2 3 -5",
+      "expected": "6",
+      "actual": "6",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "8\n5 7 7 8 2 10 7 1",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "8\n5 0 0 10 5 2 8 10\n3 4 5 0 5 9 6 9",
+      "expected": "13",
+      "actual": "13",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n8 -1\n-3 -5 -2 2 4 0 2 -4",
+      "expected": "3",
+      "actual": "3\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n8 -1\n-3 -5 -2 2 4 0 2 -4",
+      "expected": "11",
+      "actual": "11\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n8 -1\n-3 -5 -2 2 4 0 2 -4",
+      "expected": "14",
+      "actual": "14\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "8\n-3 -5 -2 2 4 0 2 -4",
+      "expected": "8",
+      "actual": "8",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "8 -1\n-3 -5 -2 2 4 0 2 -4",
+      "expected": "8",
+      "actual": "8",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "8\n12 2 8 13 2 4 11 13",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "8\n1 0 7 5 10 6 7 9\n6 4 4 4 5 9 10 9",
+      "expected": "9",
+      "actual": "9",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n6 -3\n0 -1 -5 -5 -5 0",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n6 -3\n0 -1 -5 -5 -5 0",
+      "expected": "3",
+      "actual": "3\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n6 -3\n0 -1 -5 -5 -5 0",
+      "expected": "12",
+      "actual": "12\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "6\n0 -1 -5 -5 -5 0",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "6 -3\n0 -1 -5 -5 -5 0",
+      "expected": "6",
+      "actual": "6",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "6\n14 8 13 5 11 1",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "6\n1 10 2 8 3 6\n0 3 4 10 5 8",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n2 1\n-2 5",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n2 1\n-2 5",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n2 1\n-2 5",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "2\n-2 5",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "2 1\n-2 5",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "2\n4 6",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "2\n3 4\n3 5",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n4 -2\n2 5 -4 0",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n4 -2\n2 5 -4 0",
+      "expected": "4",
+      "actual": "4\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n4 -2\n2 5 -4 0",
+      "expected": "1",
+      "actual": "1\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "4\n2 5 -4 0",
+      "expected": "7",
+      "actual": "7",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "4 -2\n2 5 -4 0",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "4\n10 2 8 14",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "4\n8 0 10 8\n1 2 7 10",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n5 0\n-1 2 -3 3 -2",
+      "expected": "2",
+      "actual": "2\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n5 0\n-1 2 -3 3 -2",
+      "expected": "4",
+      "actual": "4\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n5 0\n-1 2 -3 3 -2",
+      "expected": "4",
+      "actual": "4\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "5\n-1 2 -3 3 -2",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "5 0\n-1 2 -3 3 -2",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "5\n9 1 9 10 2",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "5\n2 9 2 4 2\n7 10 1 0 1",
+      "expected": "4",
+      "actual": "4",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n1 -4\n3",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n1 -4\n3",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n1 -4\n3",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "1\n3",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "1 -4\n3",
+      "expected": "-1",
+      "actual": "-1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "1\n8",
+      "expected": "8",
+      "actual": "8",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "1\n1\n0",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGK.cpp",
+      "input": "1\n1 -4\n-5",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGLONHONK.cpp",
+      "input": "1\n1 -4\n-5",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/TONGNHOHONK.cpp",
+      "input": "1\n1 -4\n-5",
+      "expected": "0",
+      "actual": "0\r\n",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "hoc_C++/CBAI2.cpp",
+      "input": "1\n-5",
+      "expected": "-5",
+      "actual": "-5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day17month11/TONGK.cpp",
+      "input": "1 -4\n-5",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "Bài_GV_Tin/Nộp/day22month8/GIFT.cpp",
+      "input": "1\n3",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/CAPCHUDETOT.cpp",
+      "input": "1\n3\n3",
+      "expected": "0",
+      "actual": "0",
+      "returncode": 0,
+      "passed": true,
+      "kind": "brute force seed=93"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "2 1",
+      "expected": "1",
+      "actual": "2",
+      "returncode": 0,
+      "passed": false,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "2 2",
+      "expected": "3",
+      "actual": "4",
+      "returncode": 0,
+      "passed": false,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "2 3",
+      "expected": "5",
+      "actual": "6",
+      "returncode": 0,
+      "passed": false,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "2 4",
+      "expected": "7",
+      "actual": "7",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "2 5",
+      "expected": "9",
+      "actual": "9",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "3 1",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "3 2",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "3 3",
+      "expected": "4",
+      "actual": "4",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "3 4",
+      "expected": "5",
+      "actual": "6",
+      "returncode": 0,
+      "passed": false,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "3 5",
+      "expected": "7",
+      "actual": "7",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "4 1",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "4 2",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "4 3",
+      "expected": "3",
+      "actual": "4",
+      "returncode": 0,
+      "passed": false,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "4 4",
+      "expected": "5",
+      "actual": "5",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "4 5",
+      "expected": "6",
+      "actual": "6",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "5 1",
+      "expected": "1",
+      "actual": "1",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "5 2",
+      "expected": "2",
+      "actual": "2",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "5 3",
+      "expected": "3",
+      "actual": "3",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "5 4",
+      "expected": "4",
+      "actual": "4",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/KKOCHIAHET.cpp",
+      "input": "5 5",
+      "expected": "6",
+      "actual": "6",
+      "returncode": 0,
+      "passed": true,
+      "kind": "enumerated oracle"
+    },
+    {
+      "path": "VFORGE/MANGCONGDON/TONGDOAN.cpp",
+      "input": "5 3\n1 -2 3 4 5\n1 5\n2 3\n4 4",
+      "expected": "11 1 4",
+      "actual": "11 1 4 ",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic: prefix sum boundary/negative/64-bit"
+    },
+    {
+      "path": "VFORGE/MANGCONGDON/TONGDOAN.cpp",
+      "input": "1 1\n0\n1 1",
+      "expected": "0",
+      "actual": "0 ",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic: prefix sum boundary/negative/64-bit"
+    },
+    {
+      "path": "VFORGE/MANGCONGDON/TONGDOAN.cpp",
+      "input": "3 2\n1000000000 1000000000 1000000000\n1 3\n3 3",
+      "expected": "3000000000 1000000000",
+      "actual": "3000000000 1000000000 ",
+      "returncode": 0,
+      "passed": true,
+      "kind": "synthetic: prefix sum boundary/negative/64-bit"
+    }
+  ]
+}
