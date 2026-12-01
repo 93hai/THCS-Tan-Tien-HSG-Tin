@@ -2,7 +2,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-long long a[100005],dp[100005];
+long long a[200005],dp[200005];
 
 int main(){
     ios_base::sync_with_stdio(false);
