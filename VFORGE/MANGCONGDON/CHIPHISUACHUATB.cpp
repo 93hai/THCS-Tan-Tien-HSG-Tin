@@ -16,7 +16,7 @@ int main(){
     for(int i=1;i<=n;i++){
         cin >> a[i];
     }
-    for(int i=1;i<=200005;i++){
+    for(int i=1;i<=200000;i++){
             dp[i] = dp[i-1] + a[i];
     }
 
@@ -24,6 +24,6 @@ int main(){
     for(int i=0;i<q;i++){
         long long l,r;
         cin >> l >> r;
-        cout << fixed << setprecision(6) << (double) (dp[r] + dp[l-1]) / 2 << "\n";
+        cout << fixed << setprecision(6) << (double) (dp[r] - dp[l-1]) / (r - l + 1) << "\n";
     }
 }
