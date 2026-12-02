@@ -2,15 +2,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-vector<pair<int, int>> dem(26);
-
-void build(){
-    for(int i=0;i<26;i++){
-        dem[i].first = 'a' + i;
-        dem[i].second = 0;
-    }
-}
-
+long long dp[100005][26];
 
 int main(){
     ios_base::sync_with_stdio(false);
@@ -21,9 +13,19 @@ int main(){
     int q;
     cin >> q;
 
-    build();
-
     for(int i=0;i<s.size();i++){
-        dem[s[i] - 'a']
+        int j=0;
+        while(j<26){
+            dp[i][j] = dp[i-1][j];
+            j++;
+        }
+        dp[i][s[i] - 'a']++;
+    }
+
+    for(int i=0;i<q;i++){
+        char b;
+        long long l,r;
+        cin >> b >> l >> r;
+        cout << dp[r][b-'a'] - dp[l-1][b-'a'] << "\n";
     }
 }
