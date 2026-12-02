@@ -1,4 +1,4 @@
-//link bai:https://oj.vforge.edu.vn/course/vforge-hsgt-tran-sy-hai/lesson/3171/problem/sm_g3_p19/
+//link bai:https://oj.vforge.edu.vn/course/vforge-hsgt-tran-sy-hai/lesson/3171/problem/zero_sum_subarray/
 #include<bits/stdc++.h>
 using namespace std;
 
@@ -19,14 +19,14 @@ int main(){
     for(int i=1;i<=n;i++){
         cin >> a[i];
     }
+    long long dem = 0;
     for(int i=1;i<=n;i++){
         dp[i] = dp[i-1] + a[i];
         he[dp[i]]++;
         if(he[dp[i]] >= 2){
-            cout << "YES";
-            return 0;
+            dem += he[dp[i]] - 1;
         }
     }
-    cout << "NO";
+    cout << dem;
     return 0;
 }
