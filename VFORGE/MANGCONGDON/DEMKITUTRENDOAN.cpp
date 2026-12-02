@@ -16,8 +16,13 @@ int main(){
     for(int i=0;i<s.size();i++){
         int j=0;
         while(j<26){
-            dp[i][j] = dp[i-1][j];
-            j++;
+            if(i == 0){
+                dp[i][j] = 0;
+                j++;
+            }else{
+                dp[i][j] = dp[i-1][j];
+                j++;
+            }
         }
         dp[i][s[i] - 'a']++;
     }
