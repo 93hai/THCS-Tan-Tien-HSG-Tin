@@ -31,6 +31,6 @@ int main(){
         char b;
         long long l,r;
         cin >> b >> l >> r;
-        cout << dp[r][b-'a'] - dp[l-1][b-'a'] << "\n";
+        cout << dp[r-1][b-'a'] - dp[l-2][b-'a'] << "\n";
     }
 }
