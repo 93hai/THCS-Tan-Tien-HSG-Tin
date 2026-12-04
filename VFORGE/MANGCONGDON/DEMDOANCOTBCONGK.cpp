@@ -25,7 +25,7 @@ int main(){
     long long dem = 0;
     for(int i=1;i<=n;i++){
         he[dp[i]]++;
-        if(he[dp[i]] >= 2) dem++;
+        if(he[dp[i]] >= 2) dem += he[dp[i]] - 1;
     }
     
     cout << dem;
