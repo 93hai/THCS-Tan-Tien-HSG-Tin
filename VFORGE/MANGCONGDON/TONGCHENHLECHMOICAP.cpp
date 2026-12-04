@@ -23,9 +23,8 @@ int main(){
     for(int i=1;i<=n;i++){
         dp[i] = dp[i-1] + a[i];
         sum += a[i] * (i-1) - dp[i-1];
-        cout << sum << "\n";
     }
 
-    cout << sum / n;
+    cout << sum;
     return 0;
 }
