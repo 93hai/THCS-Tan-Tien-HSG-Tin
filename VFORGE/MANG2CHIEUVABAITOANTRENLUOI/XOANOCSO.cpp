@@ -24,16 +24,24 @@ int main(){
             ycount = g * g;
         }
 
-        //cout << "gia tri x: " << xcount << " " << "gia tri y: " << ycount << "\n";
+        cout << "gia tri x: " << xcount << " " << "gia tri y: " << ycount << "\n";
 
         long long kqcheo = (xcount + ycount) / 2;
 
         if(x == y){
             cout << kqcheo << "\n";
         }else if(x < y){
-            cout << kqcheo + (y - x) << "\n";
+            if(g % 2 == 0){
+                cout << kqcheo + (y - x) << "\n";
+            }else{
+                cout << kqcheo - (y - x) << "\n";
+            }
         }else{
-            cout << kqcheo + (x - y) << "\n";
+            if(g % 2 == 0){
+                cout << kqcheo - (x - y) << "\n";
+            }else{
+                cout << kqcheo + (x - y) << "\n";
+            }
         }
     }
     return 0;
