@@ -11,7 +11,7 @@ int main(){
 
     for(int i=0;i<t;i++){
         long long x,y;
-        cin >> x >> y;
+        cin >> y >> x;
 
         long long g = max(x,y);
 
@@ -24,7 +24,7 @@ int main(){
             ycount = g * g;
         }
 
-        cout << "gia tri x: " << xcount << " " << "gia tri y: " << ycount << "\n";
+        //cout << "gia tri x: " << xcount << " " << "gia tri y: " << ycount << "\n";
 
         long long kqcheo = (xcount + ycount) / 2;
 
