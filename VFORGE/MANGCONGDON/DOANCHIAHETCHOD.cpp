@@ -21,10 +21,13 @@ int main(){
 
     map<long long, int> he;
 
+    he[0] = 1;
+
     long long dem = 0;
     for(int i=1;i<=n;i++){
-        he[dp[i] % d]++;
-        if(he[dp[i] % d] >= 2) dem += he[dp[i] % d] - 1;
+        long long x = (dp[i] % d + d) % d;
+        he[x]++;
+        if(he[x] >= 2) dem += he[x] - 1;
     }
     
     cout << dem;
