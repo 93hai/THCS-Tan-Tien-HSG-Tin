@@ -20,9 +20,9 @@ int main(){
 
     cout << "\n";
 */
-    for(int i=0;i<=do_dai_xau;i++){
+    for(int i=0;i<do_dai_xau;i++){
         int x = i;
-        int y = i + k - 1;
+        int y = i + k;
         bool flag = true;
         while(x<=y){
             if(s[x] == s[y]){
@@ -34,12 +34,12 @@ int main(){
             }
         }
         if(flag){
-            for(int j=i;j<=i+k-1;j++){
+            for(int j=i;j<=i+k;j++){
                 cout << s[j];
             }
             return 0;
         }
     }
-    cout << "NO";
+    cout << "No";
     return 0;
 }
