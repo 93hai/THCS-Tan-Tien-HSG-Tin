@@ -39,12 +39,16 @@ int main(){
     }
 
     for(int i=1;i<=q;i++){
-        a[thao_tac[i].dau]+=truy_van[thao_tac[i].dau];
-        a[thao_tac[i].cuoi]-=truy_van[thao_tac[i].dau];
+        a[thao_tac[i].dau]+=truy_van[i];
+        a[thao_tac[i].cuoi]+=truy_van[i];
     }
 
     for(int i=1;i<=n;i++){
-        cout << a[i] << " "; 
+        a[i] = a[i - 1] + a[i];
+    }
+
+    for(int i=1;i<=n;i++){
+        cout << a[i] << " ";
     }
     return 0;
 }
