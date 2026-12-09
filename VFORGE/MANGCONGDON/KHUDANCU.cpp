@@ -2,15 +2,18 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-char a[505][505];
-int b[505][505];
-
 int main(){
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
 
     int m,n,d,k;
     cin >> n >> m >> d >> k;
+
+    vector<vector<char>> a;
+    vector<vector<long long>> b;
+    a.assign(n + 5, vector<char>(m + 5));
+    b.assign(n + 5, vector<long long>(m + 5));
+
 
     for(int i=1;i<=n;i++){
         for(int j=1;j<=m;j++){
@@ -41,7 +44,7 @@ int main(){
     long long dem = 0;
     for(int i=1;i<=n;i++){
         for(int j=1;j<=m;j++){
-            if(a[i][j] == 'P' && b[i][j] == k){
+            if(a[i][j] == 'P' && b[i][j] >= k){
                 dem++;
             }
         }
