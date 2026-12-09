@@ -6,6 +6,9 @@ int main(){
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    freopen("KHUDANCU.INP", "r", stdin);
+    freopen("KHUDANCU.OUT", "w", stdout);
+
     int m,n,d,k;
     cin >> n >> m >> d >> k;
 
