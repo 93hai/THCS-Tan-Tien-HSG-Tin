@@ -2,8 +2,14 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-long long dp[100005]
-;
+struct DIEM{
+    long long dau;
+    long long cuoi;
+};
+
+DIEM thao_tac[100005];
+long long truy_van[100005];
+long long a[100005];
 
 int main(){
     ios_base::sync_with_stdio(false);
@@ -12,11 +18,33 @@ int main(){
     long long n,q,m;
     cin >> n >> q >> m;
 
-    for(int i=0;i<q;i++){
+    for(int i=1;i<=q;i++){
         long long l,r;
         cin >> l >> r;
 
-        dp[r]++;
-        dp[l-1]--;  
+        thao_tac[i].dau = l;
+        thao_tac[i].cuoi = r;  
     }
+
+    for(int i=1;i<=m;i++){
+        long long l,r;
+        cin >> l >> r;
+
+        truy_van[l]++;
+        truy_van[r+1]--;
+    }
+
+    for(int i=1;i<=m;i++){
+        truy_van[i] = truy_van[i-1] + truy_van[i];
+    }
+
+    for(int i=1;i<=q;i++){
+        a[thao_tac[i].dau]+=truy_van[thao_tac[i].dau];
+        a[thao_tac[i].cuoi]-=truy_van[thao_tac[i].dau];
+    }
+
+    for(int i=1;i<=n;i++){
+        cout << a[i] << " "; 
+    }
+    return 0;
 }
