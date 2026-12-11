@@ -8,7 +8,7 @@ int main(){
     string s;
     cin >> s;
 
-    for(int i=1;i<s.size();i++){
+    for(int i=0;i<s.size();i++){
         int dem = 1;
         bool flag = false;
         int j = i+1;
@@ -20,6 +20,7 @@ int main(){
                 if(dem == 1) cout << s[i];
                 else cout << dem << s[i];
                 flag = true;
+                i = j-1;
             }
         }
     }
