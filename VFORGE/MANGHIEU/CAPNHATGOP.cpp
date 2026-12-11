@@ -34,13 +34,13 @@ int main(){
         truy_van[r+1]--;
     }
 
-    for(int i=1;i<=m;i++){
+    for(int i=1;i<=q;i++){
         truy_van[i] = truy_van[i-1] + truy_van[i];
     }
 
     for(int i=1;i<=q;i++){
         a[thao_tac[i].dau]+=truy_van[i];
-        a[thao_tac[i].cuoi]+=truy_van[i];
+        a[thao_tac[i].cuoi + 1]-=truy_van[i];
     }
 
     for(int i=1;i<=n;i++){
