@@ -4,16 +4,7 @@ using namespace std;
 
 const long long N = 1000000;
 vector<bool> sangso(N + 5, true);
-
-bool check(long long i, long long n){
-    for(int j=2;j<i && j != i;j++){
-        long long r = i % j;
-        if(sangso[r] && sangso[j]){
-            return true;
-        }
-    }
-    return false;
-}
+vector<long long> a;
 
 void sang(){
     sangso[0] = sangso[1] = false;
@@ -23,6 +14,12 @@ void sang(){
             for(int j=i*i;j<=N;j+=i){
                 sangso[j] = false;
             }
+        }
+    }
+
+    for(int i=2;i<=N;i++){
+        if(sangso[i]){
+            a.push_back(i);
         }
     }
 }
@@ -37,10 +34,17 @@ int main(){
     sang();
 
     long long dem = 0;
-    for(int i=2;i<=n;i++){
-        if(check(i,n)){
-            dem++;
+
+    int i=0;
+    int j=n / 2;
+
+    while(i<j){
+        if(a[i] * a[j] <= n){
+            dem += j - i;
+            i++;
+        }else{
+            j--;
         }
     }
-    cout << dem;
+    cout << dem << "\n";
 }
