@@ -7,8 +7,9 @@ int main(){
     long long a,b,c;
     cin >> a >> b >> c;
 
-    long long bcnn = a * b / __gcd(a,b);
-    long long ucln = __gcd(c,bcnn);
-    bcnn = bcnn * c / ucln;
-    cout << ucln << " " << bcnn; 
+    long long ucln = __gcd(a, __gcd(b,c));
+    long long bcnn = a / __gcd(a,b) * b;
+    bcnn = bcnn / __gcd(bcnn, c) * c;
+
+    cout << ucln << " " << bcnn;
 }
