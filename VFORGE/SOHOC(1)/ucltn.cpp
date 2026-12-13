@@ -11,7 +11,7 @@ int main(){
 
     long long g = __gcd(a,b);
 
-    long long lon_nhat = 0;
+    long long lon_nhat = -1;
 
     for(long long i=1;i*i<=g;i++){
         if(g % i == 0 && i != g){
