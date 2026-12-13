@@ -28,6 +28,9 @@ int main(){
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    freopen("tichso.inp", "r", stdin);
+    freopen("tichso.out", "w", stdout);
+
     long long n;
     cin >> n;
     
@@ -36,7 +39,7 @@ int main(){
     long long dem = 0;
 
     int i=0;
-    int j=n / 2;
+    int j= a.size() - 1;
 
     while(i<j){
         if(a[i] * a[j] <= n){
