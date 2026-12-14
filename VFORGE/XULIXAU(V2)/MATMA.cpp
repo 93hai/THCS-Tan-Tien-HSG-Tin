@@ -8,18 +8,18 @@ int main(){
     string s;
     cin >> s;
 
-    long long dem = 0;
+    set<int> he;
+
     for(int i=0;i<s.size();i++){
-        while(i < s.size()){
-            if(s[i] >= '0' && s[i] <= '9'){
+        if(s[i] >= '0' && s[i] <= '9'){
+            long long sum = 0;
+            while(s[i] >= '0' && s[i] <= '9'){
+                sum = sum * 10 + s[i] - '0';
+                he.insert(sum);
                 i++;
-            }else{
-                dem++;
-                i++;
-                break;
             }
         }
     }
-    cout << dem;
+    cout << he.size();
     return 0;
 }
