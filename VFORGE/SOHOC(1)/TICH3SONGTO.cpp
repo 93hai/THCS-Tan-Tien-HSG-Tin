@@ -2,7 +2,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-const long long N = 1000000;
+const long long N = 1000100;
 vector<bool> sangso(N + 5, true);
 vector<long long> a;
 
@@ -43,9 +43,12 @@ int main(){
         long long bigger = -1;
     for(int i=2;i<a.size() - 3;i++){
         long long sum = a[i] * a[j] * a[x];
-        if(sum <= n){
-            bigger = max(bigger, sum);
+        if(sum > n){
+            break;
         }
+        bigger = max(bigger, sum);
+        j++;
+        x++;
     }
     cout << bigger;
     return 0;
