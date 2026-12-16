@@ -24,13 +24,6 @@ bool cmp(string a, string b){
     if(x.size() != y.size()){
         return x.size() < y.size();
     }else{
-        for(int i=0;i<a.size();i++){
-            if(x[i] - '0' > y[i] - '0'){
-                return y < x;
-            }else if(x[i] - '0' < y[i] - '0'){
-                return x < y;
-            }
-        }
         return x < y;
     }
 }
@@ -38,6 +31,9 @@ bool cmp(string a, string b){
 int main(){
     ios_base::sync_with_stdio(0);
     cin.tie(0), cout.tie(0);
+
+    freopen("TACHMASO.INP", "r", stdin);
+    freopen("TACHMASO.OUT", "w", stdout);
 
     string s;
     cin >> s;
