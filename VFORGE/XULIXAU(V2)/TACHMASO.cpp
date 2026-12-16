@@ -53,7 +53,7 @@ int main(){
         }
     }
 
-    sort(a.begin(), a.end(), cmp);
+    stable_sort(a.begin(), a.end(), cmp);
 
     for(int i=0;i<a.size();i++){
         cout << a[i] << " ";
