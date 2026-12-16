@@ -3,9 +3,8 @@
 using namespace std;
 
 long long demuoc(long long g){
-  if(g < 2) return 0;
   long long dem = 0;
-  for(int i=2;i*i<=g;i++){
+  for(int i=1;i*i<=g;i++){
     if(g % i == 0){
       dem++;
       if(i*i != g){
