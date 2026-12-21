@@ -2,7 +2,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-const long long N = 1e5;
+const long long N = 1e6;
 vector<long long> a(N + 5);
 vector<long long> sangso(N + 5);
 
@@ -20,6 +20,9 @@ int main(){
     ios_base::sync_with_stdio(false);
     cin.tie(nullptr);
 
+    freopen("TSNT.INP", "r", stdin);
+    freopen("TSNT.OUT", "w", stdout);
+
     long long n;
     cin >> n;
 
@@ -35,6 +38,11 @@ int main(){
             check++;
             a[i] /= sangso[a[i]];
         }
+
+        if(a[i] > 1){
+            check++;
+        }
+
         sum += check;
         lon_nhat = max(lon_nhat, check);
     }
