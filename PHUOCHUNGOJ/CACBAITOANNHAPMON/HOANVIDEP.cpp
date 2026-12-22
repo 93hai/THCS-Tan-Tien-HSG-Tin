@@ -10,13 +10,13 @@ int main(){
     long long n;
     cin >> n;
 
-    for(int i=n;i>0;i-=2){
-        a.push_back(i);
-    }
-
     for(int i=n-1;i>0;i-=2){
         a.push_back(i);
     }
+
+    for(int i=n;i>0;i-=2){
+        a.push_back(i);
+    }    
 
     for(int i=1;i<a.size();i++){
         if(abs(a[i] - a[i - 1]) == 1){
