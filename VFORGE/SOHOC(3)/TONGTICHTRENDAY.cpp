@@ -15,8 +15,8 @@ int main(){
         long long x;
         cin >> x;
 
-        sum = (sum + x + m) % m;
-        tich = (tich * x + m) % m;
+        sum = ((sum + x) % m + m) % m;
+        tich = ((tich * x) % m + m) % m;
     }
 
     cout << sum << "\n" << tich;
