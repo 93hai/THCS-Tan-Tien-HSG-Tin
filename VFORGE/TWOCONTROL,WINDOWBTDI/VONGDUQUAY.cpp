@@ -30,6 +30,8 @@ int main(){
             j--;
         }
     }
+
+    if(i == 0) dem++;
     cout << dem;
     return 0;
 }
