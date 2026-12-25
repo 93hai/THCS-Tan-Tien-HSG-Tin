@@ -21,15 +21,15 @@ int main(){
     while(j < n && i < n){
         if(sum == t){
             dem++;
-            j++;
-            sum += a[j];
-        }else if(sum > t){
+        }
+        if(sum > t){
             sum -= a[i];
             i++;
-        }else{
+        }else if(sum <= t){
             j++;
-            sum += a[i];
+            sum += a[j];
         }
+        //cout << dem << " ";
     }
     cout << dem;
     return 0;
