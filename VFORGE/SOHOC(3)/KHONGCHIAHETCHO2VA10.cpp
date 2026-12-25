@@ -11,6 +11,7 @@ void build(){
         while(j<=10 && i % j != 0){
             j++;
         }
+        j--;
 
         if(j == 10){
             dp[i] = dp[i-1] + 1;
