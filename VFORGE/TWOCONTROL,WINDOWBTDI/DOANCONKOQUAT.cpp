@@ -16,17 +16,18 @@ int main(){
 
     int j = 0;
     int i=0;
-    long long dem = 0;
+    int dai = 0;
     long long sum = a[0];
     while(j < n && i < n){
         if(sum <= t){
+            dai = max(dai, j - i + 1);
             j++;
             sum += a[j];
-            dem++;
         }else{
             sum -= a[i];
             i++;
         }
     }
-    cout << dem;
+    cout << dai;
+    return 0;
 }
