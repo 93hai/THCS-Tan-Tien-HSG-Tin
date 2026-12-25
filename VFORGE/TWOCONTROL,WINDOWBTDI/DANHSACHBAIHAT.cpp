@@ -17,6 +17,7 @@ int main(){
     map<int, int> he;
 
     int i=0, j = 0;
+    int dai = 0;
 
     while(i < n && j < n){
         if(he[a[j]] >= 1){
@@ -27,9 +28,9 @@ int main(){
             j++;
         }
 
+        dai = max(dai, j - i);
         //cout << j << " " << i << " ";
     }
-
-    cout << j - i + 1;
+    cout << dai;
     return 0;
 }
