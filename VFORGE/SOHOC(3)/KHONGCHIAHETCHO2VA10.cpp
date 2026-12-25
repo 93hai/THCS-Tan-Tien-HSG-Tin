@@ -2,18 +2,22 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-long long check(long long n){
-    long long chia_cho_2 = n / 2;
-    long long chia_cho_3 = n / 3;
-    long long chia_cho_4 = n / 4;
-    long long chia_cho_5 = n / 5;
-    long long chia_cho_6 = n / 6;
-    long long chia_cho_7 = n / 7;
-    long long chia_cho_8 = n / 8;
-    long long chia_cho_9 = n / 9;
-    long long chia_cho_10 = n / 10;
+long long dp[220];
 
-    long long cac_so_thua = 
+void build(){
+    dp[0] = 0;
+    for(int i=1;i<=210;i++){
+        int j=2;
+        while(j<=10 && i % j != 0){
+            j++;
+        }
+
+        if(j == 10){
+            dp[i] = dp[i-1] + 1;
+        }else{
+            dp[i] = dp[i-1];
+        }
+    }
 }
 
 int main(){
@@ -22,10 +26,18 @@ int main(){
     long long t;
     cin >> t;
 
+    build();
+
     for(int i=0;i<t;i++){
         long long n;
         cin >> n;
 
-        cout << check(n) << "\n";
+        long long thuong = n / 210;
+        long long du = n % 210;
+
+        long long tong = thuong * dp[210] + dp[du];
+
+        cout << tong << "\n";
     }
+    return 0;
 }
