@@ -31,7 +31,7 @@ int main(){
         }
     }
 
-    if(i == 0) dem++;
+    if(i == j) dem++;
     cout << dem;
     return 0;
 }
