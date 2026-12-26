@@ -27,7 +27,7 @@ int main(){
 
     long long dem = 0;
     for(int i : b){
-        if(he[i] > 0) dem++;
+        if(he[i] > 0) dem+= he[i];
     }
     cout << dem;
     return 0;
