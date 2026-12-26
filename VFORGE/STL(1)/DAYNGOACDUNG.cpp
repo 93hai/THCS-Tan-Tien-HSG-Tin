@@ -12,6 +12,9 @@ int main(){
     for(int i=0;i<s.size();i++){
         if(s[i] == '(') dem++;
         else if(s[i] == ')') dem--;
+        if(dem < 0){
+            return cout << "No", 0;
+        }
     }
 
     if(dem == 0) cout << "Yes";
