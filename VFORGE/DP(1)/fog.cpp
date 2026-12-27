@@ -16,11 +16,15 @@ int main(){
     }
 
     dp[0] = 0;
-    dp[1] = abs(a[1] - dp[0]);
-    dp[2] = abs(a[2] - dp[1]);
+    dp[1] = 0; //abs(dp[0] - a[1]);
+    dp[2] = dp[1] + abs(a[1] - a[2]);
 
     for(int i=3;i<=n;i++){
-        dp[i] = abs(dp[i-1] + a[i]);
+        if(dp[i-1] < dp[i-2]){
+            dp[i] = dp[i-1] + abs(a[i-1] - a[i]);
+        }else{
+            dp[i] = dp[i-2] + abs(a[i-2] - a[i]);
+        }
     }
 
     cout << dp[n];

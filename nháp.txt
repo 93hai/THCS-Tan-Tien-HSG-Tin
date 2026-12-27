@@ -1,0 +1,6 @@
+dp[i] đại diện cho chi phí tối thiểu để nhảy đến i
+Từ những trạng thái a[i] và min(dp[i], dp[i-1]);
+
+Giá trị khởi tạo là a[0] và abs(a[1] - dp[0])
+tăng dần
+đáp án nằm ở dp[n];
