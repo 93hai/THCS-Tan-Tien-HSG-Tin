@@ -24,26 +24,18 @@ int main(){
 
             a.push(so * g);
         }else if(bieu_thuc == '-'){
-            a.push(TRU);
+            a.push(-so);
         }else if(bieu_thuc == '+'){
-            a.push(CONG);
+            a.push(so);
         }
-        a.push(so);
     }
 
     long long tong = a.top();
     a.pop();
-    for(int i=0;i<a.size();i+=2){
-        char x = a.top();
-        a.pop();
-        long long g = a.top();
-        a.pop();
 
-        if(x == '-'){
-            tong -= g;
-        }else if(x == '+'){
-            tong += g;
-        }
+    while(!a.empty()){
+        tong += a.top();
+        a.pop();
     }
     
     cout << tong;
