@@ -22,9 +22,15 @@ int main(){
         }else{
             auto g = a.upper_bound(x);
 
+            //cout << *g << " " << a.size() << " " << dem << "\n";
             if(*g != a.size()){
-                a[g] = x;
+                a.erase(g);
+                a.insert(x);
+            }else{
+                dem++;
+                a.insert(x);
             }
         }
     }
+    cout << dem << " " << a.size();
 }
