@@ -20,7 +20,7 @@ int main(){
             if(!a.empty()){
                 long long j = a.top();
 
-                if((s[i] == '(' && s[j] == ')') || (s[i] == '[' && s[j] == ']')){
+                if((s[j] == '(' && s[i] == ')') || (s[j] == '[' && s[i] == ']')){
                     b[i] = j;
                     b[j] = i;
                     a.pop();
@@ -34,9 +34,9 @@ int main(){
         }
     }
 
-    if(a.empty()) return cout << "-1",0;
+    if(!a.empty()) return cout << "-1",0;
 
     for(int i=1;i<s.size();i++){
-        cout << b[i];
+        cout << b[i] << " ";
     }
 }
