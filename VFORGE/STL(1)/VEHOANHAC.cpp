@@ -8,7 +8,7 @@ int main(){
     long long n,m;
     cin >> n >> m;
 
-    multiset<long long> a;
+    multiset<int> a;
 
     for(int i=0;i<n;i++){
         long long x;
@@ -26,7 +26,7 @@ int main(){
         if(it != a.begin()){
             it--;
             cout << *it << "\n";
-            a.erase(*it);
+            a.erase(it);
         }else{
             cout << "-1" << "\n";
         }
