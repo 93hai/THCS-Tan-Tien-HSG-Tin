@@ -2,7 +2,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-set<int> a;
+vector<int> a;
 
 int main(){
     ios_base::sync_with_stdio(0), cin.tie(0), cout.tie(0);
@@ -10,27 +10,38 @@ int main(){
     long long n;
     cin >> n;
 
-
-    int dem = 0;
+    long long dem = 0;
     for(int i=0;i<n;i++){
         long long x;
         cin >> x;
 
-        if(a.empty()){
-            dem++;
-            a.insert(x);
-        }else{
-            auto g = a.upper_bound(x);
+        if(a.empty()) a.push_back(x), dem++;
+        else{
+            int l = 0, r = a.size()- 1;
+            long long point = -1;
+            while(l < r){
+                long long mid = (l + r) / 2;
 
-            //cout << *g << " " << a.size() << " " << dem << "\n";
-            if(*g != a.size()){
-                a.erase(g);
-                a.insert(x);
-            }else{
+                if(a[mid] <= x){
+                    l = mid + 1;
+                }else{
+                    r = mid - 1;
+                    point = mid;
+                }
+            }
+
+            if(point == -1){
+                a.push_back(x);
                 dem++;
-                a.insert(x);
+            }else{
+                a[point] = x;
             }
         }
     }
-    cout << dem << " " << a.size();
+
+    for(int i = 0;i<a.size();i++){
+        cout << i << " " << a[i] << "\n";
+    }
+    cout << dem;
+    return 0;
 }
