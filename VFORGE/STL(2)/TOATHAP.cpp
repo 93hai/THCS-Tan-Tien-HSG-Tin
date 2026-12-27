@@ -24,9 +24,16 @@ int main(){
 
                 if(a[mid] <= x){
                     l = mid + 1;
-                }else{
-                    r = mid - 1;
-                    point = mid;
+                }else if(a[mid] > x){
+                    if(point != -1){
+                        r = mid - 1;
+                        if(a[mid] <= a[point]){
+                            point = mid;
+                        }
+                    }else{
+                        r = mid - 1;
+                        point = mid;
+                    }
                 }
             }
 
