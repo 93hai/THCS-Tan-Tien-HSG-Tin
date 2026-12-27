@@ -2,13 +2,13 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-long long a[100005];
+int a[100005];
 long long dp[100005];
 
 int main(){
     ios_base::sync_with_stdio(0), cin.tie(0), cout.tie(0);
 
-    long long n;
+    int n;
     cin >> n;
 
     for(int i=1;i<=n;i++){
@@ -20,7 +20,7 @@ int main(){
     dp[2] = dp[1] + abs(a[1] - a[2]);
 
     for(int i=3;i<=n;i++){
-        if(dp[i-1] < dp[i-2]){
+        if(dp[i-1] + abs(dp[i-1] - a[i]) < dp[i-2] + abs(dp[i-2] - a[i])){
             dp[i] = dp[i-1] + abs(a[i-1] - a[i]);
         }else{
             dp[i] = dp[i-2] + abs(a[i-2] - a[i]);

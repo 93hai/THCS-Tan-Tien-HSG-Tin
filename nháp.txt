@@ -1,6 +1,7 @@
-dp[i] đại diện cho chi phí tối thiểu để nhảy đến i
-Từ những trạng thái a[i] và min(dp[i], dp[i-1]);
+Bước	Câu hỏi
+1. State	dp[i] đại diện cho điều gì?
+2. Transition	Tính dp[i] từ những trạng thái nào?
+3. Base case	Giá trị khởi tạo là gì?
+4. Order	Tính theo thứ tự nào?
+5. Answer	Đáp án nằm ở đâu?
 
-Giá trị khởi tạo là a[0] và abs(a[1] - dp[0])
-tăng dần
-đáp án nằm ở dp[n];
