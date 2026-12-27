@@ -20,7 +20,7 @@ int main(){
             if(!a.empty()){
                 long long j = a.top();
 
-                if(s[i] == s[j]){
+                if((s[i] == '(' && s[j] == ')') || (s[i] == '[' && s[j] == ']')){
                     b[i] = j;
                     b[j] = i;
                     a.pop();
