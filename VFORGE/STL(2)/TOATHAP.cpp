@@ -19,7 +19,7 @@ int main(){
         else{
             int l = 0, r = a.size()- 1;
             long long point = -1;
-            while(l < r){
+            while(l <= r){
                 long long mid = (l + r) / 2;
 
                 if(a[mid] <= x){
@@ -46,9 +46,6 @@ int main(){
         }
     }
 
-    for(int i = 0;i<a.size();i++){
-        cout << i << " " << a[i] << "\n";
-    }
     cout << dem;
     return 0;
 }
