@@ -12,13 +12,17 @@ int main(){
     for(int i=0;i<n;i++){
         long long x,y;
         cin >> x >> y;
-        he[x + y]++;
+        he[x - y]++;
     }
 
     long long dem = 0;
     for(auto i :he){
-        dem = dem + (i.second * (i.second - 1) / 2);
-        cout << i.first << " " << i.second << "\n";
+        if(i.first == 0) dem = dem + i.second * (i.second - 1) / 2; 
+        else if(i.first > 0){
+            if(he[-i.first] > 0){
+                dem += i.second * he[-i.first];
+            }
+        } 
     }
     cout << dem;
 }
