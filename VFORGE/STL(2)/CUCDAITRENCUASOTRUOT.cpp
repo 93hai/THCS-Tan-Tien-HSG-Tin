@@ -20,10 +20,11 @@ int main(){
             long long x;
             cin >> x;
 
-            a.push(x);
+            deque<long long> a;
 
-            if(a.size() - 1 == k){
-
+            if(a.empty()) a.push_back(x);
+            else{
+                if( )
             }
         }
     }
