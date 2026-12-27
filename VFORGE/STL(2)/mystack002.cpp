@@ -19,6 +19,7 @@ int main(){
             while(!a.empty()){
                 a.pop();
             }
+            sum = 0;
         }else if(s == "push"){
             long long x;
             cin >> x;
