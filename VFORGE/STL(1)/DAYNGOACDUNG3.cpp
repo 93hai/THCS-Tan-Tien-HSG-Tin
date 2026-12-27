@@ -14,7 +14,7 @@ int main(){
     stack<int> a;
 
     for(long long i=1;i<s.size();i++){
-        if(s[i] == '[' && s[i] == '('){
+        if(s[i] == '[' || s[i] == '('){
             a.push(i);
         }else{
             if(!a.empty()){
@@ -33,6 +33,8 @@ int main(){
             }
         }
     }
+
+    if(a.empty()) return cout << "-1",0;
 
     for(int i=1;i<s.size();i++){
         cout << b[i];
