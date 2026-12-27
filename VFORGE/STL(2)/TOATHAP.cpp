@@ -2,7 +2,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-set<int> a[200005];
+set<int> a;
 
 int main(){
     ios_base::sync_with_stdio(0), cin.tie(0), cout.tie(0);
@@ -16,12 +16,14 @@ int main(){
         long long x;
         cin >> x;
 
-        int l = 0, r = n-1;
-        while(l < r){
-            long long mid = (l + r) / 2;
+        if(a.empty()){
+            dem++;
+            a.insert(x);
+        }else{
+            auto g = a.upper_bound(x);
 
-            if(a[mid] <= x){
-                l = mid + 1;
+            if(*g != a.size()){
+                a[g] = x;
             }
         }
     }
