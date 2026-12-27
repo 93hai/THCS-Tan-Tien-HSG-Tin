@@ -23,11 +23,13 @@ int main(){
 
         auto it = a.upper_bound(x);
         
-        if(*it != 0){
+        if(it != a.begin()){
             it--;
+            cout << *it << "\n";
+            a.erase(*it);
+        }else{
+            cout << "-1" << "\n";
         }
-
-        cout << a[*it] << " ";
     }
     return 0;
 }
