@@ -8,9 +8,19 @@ int main(){
     ios_base::sync_with_stdio(0), cin.tie(0), cout.tie(0);
     long long n;
     cin >> n;
-
-    dp[1] = 1;
-    dp[2] = 2;
     
-    for(int i=0;i<)
+    for(int i=0;i<=9;i++){
+        dp[i] = i;
+    }
+
+    for(int i=10;i<=n;i++){
+        long long e = i;
+        long long r = 0;
+        while(e > 0 && r == 0){
+            r = e % 10;
+            e/=10;
+        }
+
+        
+    }
 }

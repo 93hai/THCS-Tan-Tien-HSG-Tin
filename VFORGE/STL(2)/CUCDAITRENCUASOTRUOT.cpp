@@ -14,18 +14,13 @@ int main(){
         long long n,k;
         cin >> n >> k;
 
-        queue<long long> a;
+        deque<long long> a;
+        long long a[n + 5];
 
-        for(int i=0;i<n;i++){
+        for(int i=1;i<=n;i++){
             long long x;
             cin >> x;
 
-            deque<long long> a;
-
-            if(a.empty()) a.push_back(x);
-            else{
-                if( )
-            }
         }
     }
 }
