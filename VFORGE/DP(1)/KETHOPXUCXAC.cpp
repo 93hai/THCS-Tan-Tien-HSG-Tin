@@ -3,6 +3,7 @@
 using namespace std;
 
 const long long MOD = 1e9 + 7;
+long long dp[1000005];
 
 int main(){
     ios_base::sync_with_stdio(0), cin.tie(0), cout.tie(0);
@@ -10,14 +11,28 @@ int main(){
     long long n;
     cin >> n;
 
+    dp[0] = 0;
+    dp[1] = 1;
+    dp[2] = 2;
+    dp[3] = 4;
+    dp[4] = 8;
+    dp[5] = 16;
+    dp[6] = 32;
+
+    long long sum = 63;
+
     if(n <= 6){
-        n--;
-
-        if(n == 0) return cout << "1", 0;
-        else if(n == -1) return cout << "0", 0;
-
-        cout << (n * n) % MOD;
-    }else{
-        
+        cout << dp[n];
+        return 0;
     }
+
+    for(int i=7;i<=n;i++){
+        dp[i] = (sum - dp[i-7]);
+        dp[i] %= MOD;
+        sum = (sum + dp[i]);
+        sum = (sum - dp[i-7]);
+    }
+
+    cout << dp[n];
+    return 0;
 }
