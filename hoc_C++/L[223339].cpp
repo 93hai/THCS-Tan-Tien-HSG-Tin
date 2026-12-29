@@ -2,11 +2,16 @@
 #include<bits/stdc++.h>
 using namespace std;
 
+long long sum = 0;
 
 void backtrack(long long n){
     if(n == 0){
+        cout << sum;
         return;
     }
+
+    sum += n;
+    n--;
 
     backtrack(n);
 }
