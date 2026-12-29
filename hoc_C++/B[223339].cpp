@@ -4,10 +4,11 @@ using namespace std;
 
 void backtrack(long long i, long long n){
     if(i == n){
+        cout << i;
         return;
     }
     
-    cout << i++ << " ";
+    cout << i++ << "\n";
     backtrack(i, n);
 }
 
