@@ -6,14 +6,15 @@ using namespace std;
 long long sum = -2e18;
 vector<long long> a(15);
 
-void back_track(int i,long long n, long long dem){
-    if(i >= n){
-        if(i == n) dem += a[i];
-        sum = max(dem, dem);
+void back_track(long long n, long long dem){
+    if(n == 0){
+        sum = max(sum, dem);
         return;
     }
 
-    
+    while(n--){
+        back_track(n, dem + a[n]);
+    }
 }
 
 int main(){
@@ -22,11 +23,12 @@ int main(){
     int n;
     cin >> n;
 
-    for(int i=1;i<=n;i++){
+    for(int i=0;i<n;i++){
         cin >> a[i];
     }
+    n--;
 
-    back_track(0,n,0);
+    back_track(n,0);
 
     cout << sum;
 }

@@ -6,10 +6,8 @@ long long a[25];
 long long dem = 0;
 
 void back_track(long long n,long long sum, long long x){
+    if(sum == x) dem++;
     if(n == 0){
-        if(sum == x){
-            dem++;
-        }
         return;
     }
 
