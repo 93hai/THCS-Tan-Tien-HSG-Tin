@@ -28,9 +28,11 @@ int main(){
     for(int i=1;i<=n;i++){
         cin >> a[i];
     }
-    n--;
 
     back_track(1,n,0,"0");
+
+
+    back_track(1,n,0, "1");
 
     cout << sum;
 }
