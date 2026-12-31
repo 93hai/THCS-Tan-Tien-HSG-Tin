@@ -29,7 +29,14 @@ int main(){
 
     for(int i=0;i<n;i++){
         cin >> a[i].banh >> a[i].khach;
-        a[i].thiet_hai = a[i].khach - a[i].banh;
+        long long chx_tang = min(a[i].banh, a[i].khach);
+        long long tang = min(a[i].banh * 2, a[i].khach);
+
+        if(chx_tang > tang){
+            a[i].thiet_hai = a[i].banh - a[i].khach;
+        }else{
+            a[i].thiet_hai = a[i].khach - a[i].banh;
+        }
     }
 
     sort(a, a + n, cmp);
