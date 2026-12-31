@@ -32,11 +32,7 @@ int main(){
         long long chx_tang = min(a[i].banh, a[i].khach);
         long long tang = min(a[i].banh * 2, a[i].khach);
 
-        if(chx_tang > tang){
-            a[i].thiet_hai = a[i].banh - a[i].khach;
-        }else{
-            a[i].thiet_hai = a[i].khach - a[i].banh;
-        }
+        a[i].thiet_hai = tang - chx_tang;
     }
 
     sort(a, a + n, cmp);
