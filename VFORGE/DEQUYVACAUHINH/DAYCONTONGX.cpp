@@ -4,31 +4,31 @@ using namespace std;
 
 long long a[25];
 long long dem = 0;
+long long x,n;
 
-void back_track(long long n,long long sum, long long x){
-    if(sum == x) dem++;
-    if(n == 0){
+void back_track(int i,long long sum){
+    if(n + 1 == i){
+        if(sum == x) dem++;
         return;
     }
 
-    while(n--){
-        back_track(n, sum += a[n], x);
-    }
+    if(sum > x) return;
+
+    back_track(i + 1, sum + a[i]);
+    back_track(i + 1, sum);
 }
 
 int main(){
     ios_base::sync_with_stdio(0), cin.tie(0), cout.tie(0);
 
-    long long n,x;
     cin >> n >> x;
 
-    for(int i=0;i<n;i++)
+    for(int i=1;i<=n;i++)
     {
         cin >> a[i];
     }
 
-    n--;
-    back_track(n, 0, x);
+    back_track(1, 0);
 
     cout << dem;
     return 0;

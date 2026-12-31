@@ -7,7 +7,7 @@ long long sum = -2e18;
 vector<long long> a(15);
 
 void back_track(int i,long long n, long long dem, string s){
-    if(n == i){
+    if(n + 1 == i){
         sum = max(sum, dem);
         return;
     }
@@ -15,7 +15,8 @@ void back_track(int i,long long n, long long dem, string s){
     if(s[i-1] == '1'){
         back_track(i + 1, n, dem, s + '0');
     }else{
-        back_track(i + 1, n, dem += a[i], s + '1');
+        back_track(i + 1, n, dem + a[i], s + '1');
+        back_track(i + 1, n, dem, s + '0');
     }
 }
 
@@ -30,9 +31,6 @@ int main(){
     }
 
     back_track(1,n,0,"0");
-
-
-    back_track(1,n,0, "1");
 
     cout << sum;
 }

@@ -2,21 +2,22 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-void back_track(long long n, long long dem7, long long dem4, string s){
-    if(s.size() > n && dem7 == dem4){
-        cout << s << "\n";
+long long n;
+long long ans = 2e18;
+
+void back_track(long long dem7, long long dem4, long long s){
+    if(s > n && dem7 == dem4){
+        ans = min(ans, s);
         return;
     }
 
-    if(dem7 >= 5 && dem4 >= 5){
+    if(dem7 >= 6 || dem4 >= 6){
         return;
     }
 
-    dem4++;
-    back_track(n, dem7, dem4, s + '4');
+    back_track(dem7, dem4 + 1, s * 10 + 4);
 
-    dem7++;
-    back_track(n, dem7, dem4, s + '7');
+    back_track(dem7 + 1, dem4, s * 10 + 7);
 }
 
 int main(){
@@ -26,10 +27,11 @@ int main(){
     cin >> t;
 
     while(t--){
-        long long n;
         cin >> n;
 
-        back_track(n, 0, 0, "");
+        ans = 2e18; // :>
+        back_track(0, 0, 0);
+        cout << ans << "\n";
     }
     return 0;
 }
