@@ -6,21 +6,29 @@ long long a[100005];
 long long n;
 long long dp[100005];
 
+
 void build(){
     long long lon_nhat = 0;
-    for(int i=n-1;i>=0;i--){
+    for(int i=n;i>=1;i--){
         lon_nhat = max(lon_nhat, a[i]);
 
         dp[i] = max(0LL, lon_nhat - a[i]);
+    }
+
+    for(int i=1;i<=n;i++){
+        dp[i] = dp[i] + dp[i-1]; 
     }
 }
 
 int main(){
     ios_base::sync_with_stdio(0), cin.tie(0), cout.tie(0);
 
+    freopen("VNI.inp", "r", stdin);
+    freopen("VNI.out", "w", stdout);
+
     cin >> n;
 
-    for(int i=0;i<n;i++){
+    for(int i=1;i<=n;i++){
         cin >> a[i];
     }
 
@@ -33,11 +41,7 @@ int main(){
         long long x;
         cin >> x;
         
-        cout << dp[x] << "\n";
-    }
-
-    for(int i=0;i<n;i++){
-        cout << dp[i] << " ";
+        cout << dp[n] - dp[x - 1] << "\n";
     }
     return 0;
 }
