@@ -11,7 +11,7 @@ int main(){
     cin >> n;
 
     for(int i=0;i<n;i++){
-        cin >> a[i].first >> a[i].second;
+        cin >> a[i].second >> a[i].first;
     }
 
     sort(a, a + n);
@@ -19,12 +19,13 @@ int main(){
     long long dem = 1;
     int j = 1;
     for(int i=0;i<n;i++){
-        while(j < n && a[i].second > a[j].first){
+        while(j < n-1 && a[i].first > a[j].second){
             j++;
         }
-        if(a[i].second <= a[j].first){
+        if(a[i].first <= a[j].second){
             dem++;
             i = j;
+            i--;
             j++;
         }
     }
