@@ -25,7 +25,7 @@ void back_track(long long start, long long l){
     for(int i=start;i<=n;i++){
         a[l] = i;
 
-        back_track(i, l + 1);
+        back_track(i + 1, l + 1);
     }
 }
 
@@ -34,7 +34,7 @@ int main(){
 
     cin >> n >> k;
 
-    back_track(0, 1);
+    back_track(1, 0);
     cout << dem;
     return 0;
 }
