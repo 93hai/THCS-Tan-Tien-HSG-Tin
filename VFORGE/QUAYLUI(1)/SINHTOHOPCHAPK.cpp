@@ -2,22 +2,27 @@
 #include<bits/stdc++.h>
 using namespace std;
 
+long long n,k;
+
+void back_track(long long l, string s){
+    if(l == n){
+        cout << s << "\n";
+        return;
+    }
+
+    back_track(l + 1, s );
+}
+
 int main(){
     ios_base::sync_with_stdio(0), cin.tie(0), cout.tie(0);
 
-    long long n,k;
     cin >> n;
 
     long long a[10];
 
-    for(int i=0;i<n;i++){
+    for(int i=1;i<=n;i++){
         a[i] = i + 1;
     }
 
-    do{
-        for(int i=0;i<=k;i++){
-            cout << a[i] << " ";
-        }
-        cout << "\n";
-    }while(next_permutation(a, a + n));
+    back_track(1, "");
 }
