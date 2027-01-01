@@ -18,7 +18,7 @@ int main(){
     bool flag = false;
     do{
         for(int i=1;i<=n;i++){
-            if(a[i] % i == 0 || i % a[i] == 0) flag = true, cout << a[i] << " ";
+            if(a[i] % i == 0 || i % a[i] == 0) flag = true;//, cout << a[i] << " ";
             else{
                 flag = false;
                 break;
@@ -26,7 +26,7 @@ int main(){
             //cout << a[i] << " ";
         }
         if(flag) dem++;
-        cout << "\n";
+        //cout << "\n";
     }while(next_permutation(a + 1, a + 1 + n));
     cout << dem;
     return 0;
