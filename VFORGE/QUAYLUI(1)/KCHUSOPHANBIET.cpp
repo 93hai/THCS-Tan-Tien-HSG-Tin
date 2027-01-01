@@ -13,13 +13,13 @@ void back_track(long long start, long long l){
         return;
     }
 
-    for(int i=start;i<=n;i++){
-        //if(!used[i]){
+    for(int i=1;i<=n;i++){
+        if(!used[i]){
             a[l] = i;
-            //used[i] = true;
+            used[i] = true;
             back_track(i + 1, l + 1);
-            //used[i] = false;
-        //}
+            used[i] = false;
+        }
     }
 }
 
