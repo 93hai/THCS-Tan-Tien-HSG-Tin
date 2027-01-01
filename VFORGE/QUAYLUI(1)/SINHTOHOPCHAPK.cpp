@@ -3,26 +3,27 @@
 using namespace std;
 
 long long n,k;
+long long a[11];
 
-void back_track(long long l, string s){
-    if(l == n){
-        cout << s << "\n";
+void back_track(long long start, long long l){
+    if(l > k){
+        for(int i=0;i<k;i++) cout << a[i] << " ";
+        cout << "\n";
         return;
     }
 
-    back_track(l + 1, s );
+    for(int i=0;i<k;i++){
+        a[l] = i;
+
+        back_track(start + 1, l + 1);
+
+    }
 }
 
 int main(){
     ios_base::sync_with_stdio(0), cin.tie(0), cout.tie(0);
 
-    cin >> n;
+    cin >> n >> k;
 
-    long long a[10];
-
-    for(int i=1;i<=n;i++){
-        a[i] = i + 1;
-    }
-
-    back_track(1, "");
+    back_track(1, 0);
 }
