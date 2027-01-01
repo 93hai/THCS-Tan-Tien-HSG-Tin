@@ -6,16 +6,16 @@ long long n,k;
 long long a[11];
 
 void back_track(long long start, long long l){
-    if(l > k){
+    if(l == k){
         for(int i=0;i<k;i++) cout << a[i] << " ";
         cout << "\n";
         return;
     }
 
-    for(int i=0;i<k;i++){
+    for(int i=start;i<=n;i++){
         a[l] = i;
 
-        back_track(start + 1, l + 1);
+        back_track(i + 1, l + 1);
 
     }
 }
