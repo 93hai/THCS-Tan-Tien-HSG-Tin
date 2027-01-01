@@ -10,18 +10,24 @@ int main(){
     long long n;
     cin >> n;
 
-    for(int i=0;i<n;i++){
-        a[i] = i + 1;
+    for(int i=1;i<=n;i++){
+        a[i] = i;
     }
 
     long long dem = 0;
+    bool flag = false;
     do{
-        for(int i=0;i<n;i++){
-            if(a[i] % (i + 1) == 0 && (i + 1) % a[i] == 0) dem++;
+        for(int i=1;i<=n;i++){
+            if(a[i] % i == 0 || i % a[i] == 0) flag = true, cout << a[i] << " ";
+            else{
+                flag = false;
+                break;
+            }
             //cout << a[i] << " ";
         }
-        //cout << "\n";
-    }while(next_permutation(a, a + n));
+        if(flag) dem++;
+        cout << "\n";
+    }while(next_permutation(a + 1, a + 1 + n));
     cout << dem;
     return 0;
 }
